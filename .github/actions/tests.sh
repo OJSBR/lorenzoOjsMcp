@@ -1,6 +1,6 @@
 #!/bin/bash
 #
-# Tests of ojsbrMcp, sourced by pkp/pkp-github-actions (run-plugin-actions.sh) from the OJS folder,
+# Tests of lorenzoOjsMcp, sourced by pkp/pkp-github-actions (run-plugin-actions.sh) from the OJS folder,
 # after OJS is installed with the PKP test dataset and served at http://localhost.
 #
 #  1. setup.php install: version row, tables, a second journal, plugin enabled in every journal
@@ -9,13 +9,13 @@
 #     authorization, preview/confirm writes, SSE, role changes, revocation, audit
 
 set -e
-PLUGIN_PATH=plugins/generic/ojsbrMcp
+PLUGIN_PATH=plugins/generic/lorenzoOjsMcp
 
-echo "::group::ojsbrMcp: PHPUnit"
+echo "::group::lorenzoOjsMcp: PHPUnit"
 php "${PLUGIN_PATH}/tests/ci/setup.php" install
 php lib/pkp/lib/vendor/phpunit/phpunit/phpunit --bootstrap lib/pkp/tests/phpunit-bootstrap.php --no-configuration --testdox "${PLUGIN_PATH}/tests"
 echo "::endgroup::"
 
-echo "::group::ojsbrMcp: MCP over HTTP"
+echo "::group::lorenzoOjsMcp: MCP over HTTP"
 OJS_BASE="${BASEURL:-http://localhost}/index.php" python3 "${PLUGIN_PATH}/tests/ci/mcp_test.py"
 echo "::endgroup::"

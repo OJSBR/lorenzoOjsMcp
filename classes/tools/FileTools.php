@@ -1,7 +1,7 @@
 <?php
 
 /**
- * @file plugins/generic/ojsbrMcp/classes/tools/FileTools.php
+ * @file plugins/generic/lorenzoOjsMcp/classes/tools/FileTools.php
  *
  * Copyright (c) 2026 OJSBR (https://ojsbr.com)
  * Distributed under the GNU GPL v3. For full terms see the file docs/COPYING.
@@ -14,13 +14,13 @@
  *  files endpoint does.
  */
 
-namespace APP\plugins\generic\ojsbrMcp\classes\tools;
+namespace APP\plugins\generic\lorenzoOjsMcp\classes\tools;
 
 use APP\core\Application;
 use APP\facades\Repo;
-use APP\plugins\generic\ojsbrMcp\classes\mcp\ToolContext;
-use APP\plugins\generic\ojsbrMcp\classes\mcp\ToolDefinition;
-use APP\plugins\generic\ojsbrMcp\classes\mcp\ToolError;
+use APP\plugins\generic\lorenzoOjsMcp\classes\mcp\ToolContext;
+use APP\plugins\generic\lorenzoOjsMcp\classes\mcp\ToolDefinition;
+use APP\plugins\generic\lorenzoOjsMcp\classes\mcp\ToolError;
 use APP\submission\Submission;
 use PKP\db\DAORegistry;
 use PKP\file\FileManager;
@@ -263,7 +263,7 @@ class FileTools
         if (strlen($content) > $ctx->plugin->getMaxFileBytes()) {
             throw ToolError::invalid('file_too_large', 'The file is larger than the limit set for the plugin.');
         }
-        $path = tempnam(sys_get_temp_dir(), 'ojsbrmcp');
+        $path = tempnam(sys_get_temp_dir(), 'lorenzoojsmcp');
         file_put_contents($path, $content);
         return $path;
     }

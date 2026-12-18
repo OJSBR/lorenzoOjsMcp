@@ -1,7 +1,7 @@
 <?php
 
 /**
- * @file plugins/generic/ojsbrMcp/classes/tools/StageMailer.php
+ * @file plugins/generic/lorenzoOjsMcp/classes/tools/StageMailer.php
  *
  * Copyright (c) 2026 OJSBR (https://ojsbr.com)
  * Distributed under the GNU GPL v3. For full terms see the file docs/COPYING.
@@ -11,7 +11,7 @@
  * @brief The discussion email of a workflow stage, as the discussion grid picks it.
  */
 
-namespace APP\plugins\generic\ojsbrMcp\classes\tools;
+namespace APP\plugins\generic\lorenzoOjsMcp\classes\tools;
 
 use APP\submission\Submission;
 use PKP\context\Context;

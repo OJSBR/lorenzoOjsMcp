@@ -1,7 +1,7 @@
 <?php
 
 /**
- * @file plugins/generic/ojsbrMcp/classes/tools/Formatter.php
+ * @file plugins/generic/lorenzoOjsMcp/classes/tools/Formatter.php
  *
  * Copyright (c) 2026 OJSBR (https://ojsbr.com)
  * Distributed under the GNU GPL v3. For full terms see the file docs/COPYING.
@@ -13,7 +13,7 @@
  *  locale => value maps without empty locales.
  */
 
-namespace APP\plugins\generic\ojsbrMcp\classes\tools;
+namespace APP\plugins\generic\lorenzoOjsMcp\classes\tools;
 
 use APP\core\Application;
 use APP\facades\Repo;

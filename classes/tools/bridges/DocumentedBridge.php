@@ -1,7 +1,7 @@
 <?php
 
 /**
- * @file plugins/generic/ojsbrMcp/classes/tools/bridges/DocumentedBridge.php
+ * @file plugins/generic/lorenzoOjsMcp/classes/tools/bridges/DocumentedBridge.php
  *
  * Copyright (c) 2026 OJSBR (https://ojsbr.com)
  * Distributed under the GNU GPL v3. For full terms see the file docs/COPYING.
@@ -12,7 +12,7 @@
  *  the glob of BridgeRegistry: it is built from the data on demand.
  */
 
-namespace APP\plugins\generic\ojsbrMcp\classes\tools\bridges;
+namespace APP\plugins\generic\lorenzoOjsMcp\classes\tools\bridges;
 
 class DocumentedBridge extends Bridge
 {

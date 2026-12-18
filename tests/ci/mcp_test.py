@@ -4,7 +4,7 @@
 Runs against a live OJS with the plugin installed (tests/ci/setup.php install) and needs only the
 standard library. Run from the OJS folder:
 
-    OJS_BASE=http://localhost/index.php python3 plugins/generic/ojsbrMcp/tests/ci/mcp_test.py
+    OJS_BASE=http://localhost/index.php python3 plugins/generic/lorenzoOjsMcp/tests/ci/mcp_test.py
 
 Independent of the data: it reads the journals, the manager and the submissions it uses.
 """
@@ -12,7 +12,7 @@ import json, os, subprocess, sys, urllib.request, urllib.error
 
 BASE = os.environ.get('OJS_BASE', 'http://localhost/index.php').rstrip('/')
 PHP = os.environ.get('OJS_PHP', 'php').split()
-SETUP = 'plugins/generic/ojsbrMcp/tests/ci/setup.php'
+SETUP = 'plugins/generic/lorenzoOjsMcp/tests/ci/setup.php'
 fails = 0
 passed = 0
 
@@ -91,7 +91,7 @@ def names(token, endpoint='index'):
 info = setup('install')
 print('setup:', json.dumps(info))
 check('install: tables created and the plugin enabled for the site', info['tables'] and info['siteEnabled'], info)
-J1, J2 = info['journals'][0]['path'], next(j['path'] for j in info['journals'] if j['path'] == 'ojsbrmcpci')
+J1, J2 = info['journals'][0]['path'], next(j['path'] for j in info['journals'] if j['path'] == 'lorenzoojsmcpci')
 MANAGER = info['manager']
 check('install: a manager of the first journal exists in the dataset', bool(MANAGER), info)
 if not MANAGER:

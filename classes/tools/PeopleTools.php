@@ -1,7 +1,7 @@
 <?php
 
 /**
- * @file plugins/generic/ojsbrMcp/classes/tools/PeopleTools.php
+ * @file plugins/generic/lorenzoOjsMcp/classes/tools/PeopleTools.php
  *
  * Copyright (c) 2026 OJSBR (https://ojsbr.com)
  * Distributed under the GNU GPL v3. For full terms see the file docs/COPYING.
@@ -15,12 +15,12 @@
  *  change people whose roles are all in journals they manage.
  */
 
-namespace APP\plugins\generic\ojsbrMcp\classes\tools;
+namespace APP\plugins\generic\lorenzoOjsMcp\classes\tools;
 
 use APP\facades\Repo;
-use APP\plugins\generic\ojsbrMcp\classes\mcp\ToolContext;
-use APP\plugins\generic\ojsbrMcp\classes\mcp\ToolDefinition;
-use APP\plugins\generic\ojsbrMcp\classes\mcp\ToolError;
+use APP\plugins\generic\lorenzoOjsMcp\classes\mcp\ToolContext;
+use APP\plugins\generic\lorenzoOjsMcp\classes\mcp\ToolDefinition;
+use APP\plugins\generic\lorenzoOjsMcp\classes\mcp\ToolError;
 use Carbon\Carbon;
 use PKP\core\Core;
 use PKP\invitation\core\enums\ValidationContext;

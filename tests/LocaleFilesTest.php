@@ -1,7 +1,7 @@
 <?php
 
 /**
- * @file plugins/generic/ojsbrMcp/tests/LocaleFilesTest.php
+ * @file plugins/generic/lorenzoOjsMcp/tests/LocaleFilesTest.php
  *
  * Copyright (c) 2026 OJSBR (https://ojsbr.com)
  * Distributed under the GNU GPL v3. For full terms see the file docs/COPYING.
@@ -12,7 +12,7 @@
  *  key the code and templates use exists.
  */
 
-namespace APP\plugins\generic\ojsbrMcp\tests;
+namespace APP\plugins\generic\lorenzoOjsMcp\tests;
 
 use PHPUnit\Framework\Attributes\CoversNothing;
 use PKP\tests\PKPTestCase;
@@ -21,7 +21,7 @@ use PKP\tests\PKPTestCase;
 class LocaleFilesTest extends PKPTestCase
 {
     public const LOCALES = ['en', 'es', 'pt_BR'];
-    public const PREFIX = 'plugins.generic.ojsbrMcp.';
+    public const PREFIX = 'plugins.generic.lorenzoOjsMcp.';
 
     /** @return array<string, string> msgid => msgstr */
     public static function parse(string $file): array
@@ -76,7 +76,7 @@ class LocaleFilesTest extends PKPTestCase
         $root = dirname(__DIR__);
         $sources = array_merge(glob("{$root}/*.php"), glob("{$root}/classes/*/*.php"), glob("{$root}/templates/*.tpl"));
         foreach ($sources as $source) {
-            preg_match_all('/plugins\.generic\.ojsbrMcp\.[A-Za-z0-9_.]*/', file_get_contents($source), $m);
+            preg_match_all('/plugins\.generic\.lorenzoOjsMcp\.[A-Za-z0-9_.]*/', file_get_contents($source), $m);
             foreach (array_unique($m[0]) as $key) {
                 if (str_ends_with($key, '.')) {
                     continue; // Built with a variable part, checked below.
@@ -88,10 +88,10 @@ class LocaleFilesTest extends PKPTestCase
         foreach (['credentials', 'create', 'audit', 'connect', 'settings'] as $tab) {
             $this->assertArrayHasKey(self::PREFIX . "tab.{$tab}", $master);
         }
-        foreach (\APP\plugins\generic\ojsbrMcp\classes\tools\ToolRegistry::CATEGORIES as $category) {
+        foreach (\APP\plugins\generic\lorenzoOjsMcp\classes\tools\ToolRegistry::CATEGORIES as $category) {
             $this->assertArrayHasKey(self::PREFIX . "category.{$category}", $master);
         }
-        foreach (array_keys(\APP\plugins\generic\ojsbrMcp\classes\tools\ToolRegistry::all()) as $tool) {
+        foreach (array_keys(\APP\plugins\generic\lorenzoOjsMcp\classes\tools\ToolRegistry::all()) as $tool) {
             $this->assertArrayHasKey(self::PREFIX . "tool.{$tool}", $master, "Title of {$tool} for the credential form.");
             $this->assertArrayHasKey(self::PREFIX . "tool.{$tool}.description", $master, "Description of {$tool} for the credential form.");
         }

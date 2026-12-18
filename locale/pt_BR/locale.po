@@ -1,997 +1,997 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: ojsbrMcp\n"
+"Project-Id-Version: lorenzoOjsMcp\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-msgid "plugins.generic.ojsbrMcp.displayName"
-msgstr "OJSBR MCP (agentes de IA)"
+msgid "plugins.generic.lorenzoOjsMcp.displayName"
+msgstr "Lorenzo OJS MCP (agentes de IA)"
 
-msgid "plugins.generic.ojsbrMcp.description"
+msgid "plugins.generic.lorenzoOjsMcp.description"
 msgstr "Um servidor MCP dentro do OJS: agentes de IA (Codex, Claude Code, Cursor...) fazem o trabalho editorial por ferramentas, cada um com sua credencial limitada às revistas e ferramentas escolhidas e ao que a conta vinculada pode fazer, com registro de auditoria de cada chamada. Autoral OJSBR."
 
-msgid "plugins.generic.ojsbrMcp.menu"
-msgstr "MCP (agentes de IA)"
+msgid "plugins.generic.lorenzoOjsMcp.menu"
+msgstr "Lorenzo OJS MCP"
 
-msgid "plugins.generic.ojsbrMcp.manage"
+msgid "plugins.generic.lorenzoOjsMcp.manage"
 msgstr "Credenciais e auditoria"
 
-msgid "plugins.generic.ojsbrMcp.pageTitle"
-msgstr "MCP: agentes de IA"
+msgid "plugins.generic.lorenzoOjsMcp.pageTitle"
+msgstr "Servidor MCP para agentes de IA"
 
-msgid "plugins.generic.ojsbrMcp.intro"
+msgid "plugins.generic.lorenzoOjsMcp.intro"
 msgstr "Cada agente de IA se conecta com sua própria credencial. A credencial age como a conta OJS de quem a criou e só pode restringir o que essa conta pode fazer: as revistas e ferramentas escolhidas aqui, cruzadas a cada chamada com os papéis e designações atuais da conta. Revogar uma credencial bloqueia a chamada seguinte."
 
-msgid "plugins.generic.ojsbrMcp.tab.credentials"
+msgid "plugins.generic.lorenzoOjsMcp.tab.credentials"
 msgstr "Credenciais"
 
-msgid "plugins.generic.ojsbrMcp.tab.create"
+msgid "plugins.generic.lorenzoOjsMcp.tab.create"
 msgstr "Nova credencial"
 
-msgid "plugins.generic.ojsbrMcp.tab.audit"
+msgid "plugins.generic.lorenzoOjsMcp.tab.audit"
 msgstr "Auditoria"
 
-msgid "plugins.generic.ojsbrMcp.tab.connect"
+msgid "plugins.generic.lorenzoOjsMcp.tab.connect"
 msgstr "Conectar um cliente"
 
-msgid "plugins.generic.ojsbrMcp.tab.settings"
+msgid "plugins.generic.lorenzoOjsMcp.tab.settings"
 msgstr "Configurações"
 
-msgid "plugins.generic.ojsbrMcp.token.title"
+msgid "plugins.generic.lorenzoOjsMcp.token.title"
 msgstr "Credencial \"{$name}\" criada"
 
-msgid "plugins.generic.ojsbrMcp.token.once"
+msgid "plugins.generic.lorenzoOjsMcp.token.once"
 msgstr "Copie o token agora: ele aparece só desta vez e não pode ser recuperado. Se for perdido, revogue a credencial e crie outra."
 
-msgid "plugins.generic.ojsbrMcp.token.label"
+msgid "plugins.generic.lorenzoOjsMcp.token.label"
 msgstr "Token"
 
-msgid "plugins.generic.ojsbrMcp.token.next"
+msgid "plugins.generic.lorenzoOjsMcp.token.next"
 msgstr "Guarde-o como variável de ambiente (por exemplo OJS_MCP_TOKEN) ou no cofre de segredos do cliente; veja \"Conectar um cliente\"."
 
-msgid "plugins.generic.ojsbrMcp.copy"
+msgid "plugins.generic.lorenzoOjsMcp.copy"
 msgstr "Copiar"
 
-msgid "plugins.generic.ojsbrMcp.show"
+msgid "plugins.generic.lorenzoOjsMcp.show"
 msgstr "mostrar"
 
-msgid "plugins.generic.ojsbrMcp.credentials.scope"
+msgid "plugins.generic.lorenzoOjsMcp.credentials.scope"
 msgstr "Você vê as credenciais das revistas que gerencia e as suas."
 
-msgid "plugins.generic.ojsbrMcp.credentials.none"
+msgid "plugins.generic.lorenzoOjsMcp.credentials.none"
 msgstr "Nenhuma credencial ainda."
 
-msgid "plugins.generic.ojsbrMcp.field.name"
+msgid "plugins.generic.lorenzoOjsMcp.field.name"
 msgstr "Nome"
 
-msgid "plugins.generic.ojsbrMcp.field.name.placeholder"
+msgid "plugins.generic.lorenzoOjsMcp.field.name.placeholder"
 msgstr "ex.: Codex – produção"
 
-msgid "plugins.generic.ojsbrMcp.field.status"
+msgid "plugins.generic.lorenzoOjsMcp.field.status"
 msgstr "Situação"
 
-msgid "plugins.generic.ojsbrMcp.field.account"
+msgid "plugins.generic.lorenzoOjsMcp.field.account"
 msgstr "Conta OJS"
 
-msgid "plugins.generic.ojsbrMcp.field.journals"
+msgid "plugins.generic.lorenzoOjsMcp.field.journals"
 msgstr "Revistas"
 
-msgid "plugins.generic.ojsbrMcp.field.journal"
+msgid "plugins.generic.lorenzoOjsMcp.field.journal"
 msgstr "Revista"
 
-msgid "plugins.generic.ojsbrMcp.field.tools"
+msgid "plugins.generic.lorenzoOjsMcp.field.tools"
 msgstr "Ferramentas"
 
-msgid "plugins.generic.ojsbrMcp.field.token"
+msgid "plugins.generic.lorenzoOjsMcp.field.token"
 msgstr "Token"
 
-msgid "plugins.generic.ojsbrMcp.field.dates"
+msgid "plugins.generic.lorenzoOjsMcp.field.dates"
 msgstr "Datas"
 
-msgid "plugins.generic.ojsbrMcp.field.expires"
+msgid "plugins.generic.lorenzoOjsMcp.field.expires"
 msgstr "Expira em (opcional)"
 
-msgid "plugins.generic.ojsbrMcp.field.credential"
+msgid "plugins.generic.lorenzoOjsMcp.field.credential"
 msgstr "Credencial"
 
-msgid "plugins.generic.ojsbrMcp.field.result"
+msgid "plugins.generic.lorenzoOjsMcp.field.result"
 msgstr "Resultado"
 
-msgid "plugins.generic.ojsbrMcp.field.tool"
+msgid "plugins.generic.lorenzoOjsMcp.field.tool"
 msgstr "Ferramenta"
 
-msgid "plugins.generic.ojsbrMcp.field.from"
+msgid "plugins.generic.lorenzoOjsMcp.field.from"
 msgstr "De"
 
-msgid "plugins.generic.ojsbrMcp.field.to"
+msgid "plugins.generic.lorenzoOjsMcp.field.to"
 msgstr "Até"
 
-msgid "plugins.generic.ojsbrMcp.field.when"
+msgid "plugins.generic.lorenzoOjsMcp.field.when"
 msgstr "Quando"
 
-msgid "plugins.generic.ojsbrMcp.field.operation"
+msgid "plugins.generic.lorenzoOjsMcp.field.operation"
 msgstr "Operação"
 
-msgid "plugins.generic.ojsbrMcp.field.submission"
+msgid "plugins.generic.lorenzoOjsMcp.field.submission"
 msgstr "Submissão"
 
-msgid "plugins.generic.ojsbrMcp.field.details"
+msgid "plugins.generic.lorenzoOjsMcp.field.details"
 msgstr "Detalhes"
 
-msgid "plugins.generic.ojsbrMcp.status.active"
+msgid "plugins.generic.lorenzoOjsMcp.status.active"
 msgstr "ativa"
 
-msgid "plugins.generic.ojsbrMcp.status.revoked"
+msgid "plugins.generic.lorenzoOjsMcp.status.revoked"
 msgstr "revogada"
 
-msgid "plugins.generic.ojsbrMcp.status.expired"
+msgid "plugins.generic.lorenzoOjsMcp.status.expired"
 msgstr "expirada"
 
-msgid "plugins.generic.ojsbrMcp.confirmWrites"
+msgid "plugins.generic.lorenzoOjsMcp.confirmWrites"
 msgstr "Alterações exigem uma segunda chamada confirmada"
 
-msgid "plugins.generic.ojsbrMcp.confirmWrites.short"
+msgid "plugins.generic.lorenzoOjsMcp.confirmWrites.short"
 msgstr "alterações exigem confirmação"
 
-msgid "plugins.generic.ojsbrMcp.confirmWrites.help"
+msgid "plugins.generic.lorenzoOjsMcp.confirmWrites.help"
 msgstr "Recomendado. Uma ferramenta que altera o OJS (decisão, designação, e-mail, publicação) primeiro devolve uma prévia sem alterar nada; o agente precisa mostrá-la à pessoa e chamar de novo com confirm=true. Clientes como Claude Code e Codex também pedem autorização à pessoa antes de cada chamada."
 
-msgid "plugins.generic.ojsbrMcp.toolCount"
+msgid "plugins.generic.lorenzoOjsMcp.toolCount"
 msgstr "{$tools} ferramentas ({$writes} que alteram o OJS)"
 
-msgid "plugins.generic.ojsbrMcp.createdOn"
+msgid "plugins.generic.lorenzoOjsMcp.createdOn"
 msgstr "Criada em {$date} por {$name}"
 
-msgid "plugins.generic.ojsbrMcp.lastUsed"
+msgid "plugins.generic.lorenzoOjsMcp.lastUsed"
 msgstr "Último uso {$date}"
 
-msgid "plugins.generic.ojsbrMcp.expiresOn"
+msgid "plugins.generic.lorenzoOjsMcp.expiresOn"
 msgstr "Expira em {$date}"
 
-msgid "plugins.generic.ojsbrMcp.revokedOn"
+msgid "plugins.generic.lorenzoOjsMcp.revokedOn"
 msgstr "Revogada em {$date} por {$name}"
 
-msgid "plugins.generic.ojsbrMcp.revoke"
+msgid "plugins.generic.lorenzoOjsMcp.revoke"
 msgstr "Revogar"
 
-msgid "plugins.generic.ojsbrMcp.revoke.confirm"
+msgid "plugins.generic.lorenzoOjsMcp.revoke.confirm"
 msgstr "Revogar \"{$name}\"? A próxima chamada será recusada. Não é possível desfazer."
 
-msgid "plugins.generic.ojsbrMcp.revoked"
+msgid "plugins.generic.lorenzoOjsMcp.revoked"
 msgstr "Credencial \"{$name}\" revogada."
 
-msgid "plugins.generic.ojsbrMcp.removeJournal"
+msgid "plugins.generic.lorenzoOjsMcp.removeJournal"
 msgstr "Retirar esta revista"
 
-msgid "plugins.generic.ojsbrMcp.removeJournal.confirm"
+msgid "plugins.generic.lorenzoOjsMcp.removeJournal.confirm"
 msgstr "Retirar esta revista de \"{$name}\"? Ela continua funcionando nas outras revistas."
 
-msgid "plugins.generic.ojsbrMcp.journalRemoved"
+msgid "plugins.generic.lorenzoOjsMcp.journalRemoved"
 msgstr "Esta revista foi retirada de \"{$name}\"."
 
-msgid "plugins.generic.ojsbrMcp.create.account"
+msgid "plugins.generic.lorenzoOjsMcp.create.account"
 msgstr "A credencial agirá como a sua conta: {$user}."
 
-msgid "plugins.generic.ojsbrMcp.ojsUnsupported"
+msgid "plugins.generic.lorenzoOjsMcp.ojsUnsupported"
 msgstr "Este plugin é homologado para o OJS {$required} ou superior, e este site usa o OJS {$current}. Não é possível criar credenciais, e os agentes recebem um erro até o OJS ser atualizado."
 
-msgid "plugins.generic.ojsbrMcp.create.blocked"
+msgid "plugins.generic.lorenzoOjsMcp.create.blocked"
 msgstr "A criação de credenciais está desativada: atualize o OJS para a versão indicada acima."
 
-msgid "plugins.generic.ojsbrMcp.create.noJournals"
+msgid "plugins.generic.lorenzoOjsMcp.create.noJournals"
 msgstr "Você não tem revista onde possa criar credenciais (plugin ativo e papel editorial)."
 
-msgid "plugins.generic.ojsbrMcp.create.submit"
+msgid "plugins.generic.lorenzoOjsMcp.create.submit"
 msgstr "Criar credencial"
 
-msgid "plugins.generic.ojsbrMcp.tools.help"
+msgid "plugins.generic.lorenzoOjsMcp.tools.help"
 msgstr "Escolha só o que o agente precisa. Ferramentas de leitura nunca alteram nada."
 
-msgid "plugins.generic.ojsbrMcp.preset.read"
+msgid "plugins.generic.lorenzoOjsMcp.preset.read"
 msgstr "Somente leitura"
 
-msgid "plugins.generic.ojsbrMcp.preset.all"
+msgid "plugins.generic.lorenzoOjsMcp.preset.all"
 msgstr "Editor completo"
 
-msgid "plugins.generic.ojsbrMcp.preset.none"
+msgid "plugins.generic.lorenzoOjsMcp.preset.none"
 msgstr "Nenhuma"
 
-msgid "plugins.generic.ojsbrMcp.tool.write"
+msgid "plugins.generic.lorenzoOjsMcp.tool.write"
 msgstr "altera o OJS"
 
-msgid "plugins.generic.ojsbrMcp.tool.destructive"
+msgid "plugins.generic.lorenzoOjsMcp.tool.destructive"
 msgstr "sensível"
 
-msgid "plugins.generic.ojsbrMcp.category.journal"
+msgid "plugins.generic.lorenzoOjsMcp.category.journal"
 msgstr "Revista"
 
-msgid "plugins.generic.ojsbrMcp.category.submissions"
+msgid "plugins.generic.lorenzoOjsMcp.category.submissions"
 msgstr "Submissões"
 
-msgid "plugins.generic.ojsbrMcp.category.workflow"
+msgid "plugins.generic.lorenzoOjsMcp.category.workflow"
 msgstr "Fluxo e decisões"
 
-msgid "plugins.generic.ojsbrMcp.category.review"
+msgid "plugins.generic.lorenzoOjsMcp.category.review"
 msgstr "Avaliação por pares"
 
-msgid "plugins.generic.ojsbrMcp.category.discussions"
+msgid "plugins.generic.lorenzoOjsMcp.category.discussions"
 msgstr "Discussões"
 
-msgid "plugins.generic.ojsbrMcp.category.publication"
+msgid "plugins.generic.lorenzoOjsMcp.category.publication"
 msgstr "Publicação"
 
-msgid "plugins.generic.ojsbrMcp.category.files"
+msgid "plugins.generic.lorenzoOjsMcp.category.files"
 msgstr "Arquivos e composições"
 
-msgid "plugins.generic.ojsbrMcp.category.issues"
+msgid "plugins.generic.lorenzoOjsMcp.category.issues"
 msgstr "Edições"
 
-msgid "plugins.generic.ojsbrMcp.category.users"
+msgid "plugins.generic.lorenzoOjsMcp.category.users"
 msgstr "Pessoas"
 
-msgid "plugins.generic.ojsbrMcp.category.stats"
+msgid "plugins.generic.lorenzoOjsMcp.category.stats"
 msgstr "Estatísticas"
 
-msgid "plugins.generic.ojsbrMcp.error.name"
+msgid "plugins.generic.lorenzoOjsMcp.error.name"
 msgstr "Dê um nome à credencial."
 
-msgid "plugins.generic.ojsbrMcp.error.journals"
+msgid "plugins.generic.lorenzoOjsMcp.error.journals"
 msgstr "Escolha pelo menos uma revista."
 
-msgid "plugins.generic.ojsbrMcp.error.tools"
+msgid "plugins.generic.lorenzoOjsMcp.error.tools"
 msgstr "Escolha pelo menos uma ferramenta."
 
-msgid "plugins.generic.ojsbrMcp.error.expires"
+msgid "plugins.generic.lorenzoOjsMcp.error.expires"
 msgstr "A data de expiração deve ser futura."
 
-msgid "plugins.generic.ojsbrMcp.error.notAllowed"
+msgid "plugins.generic.lorenzoOjsMcp.error.notAllowed"
 msgstr "Você não tem permissão para alterar esta credencial."
 
-msgid "plugins.generic.ojsbrMcp.audit.help"
+msgid "plugins.generic.lorenzoOjsMcp.audit.help"
 msgstr "Cada chamada de ferramenta (inclusive recusadas e com falha), cada autenticação recusada e cada alteração de credencial. Tokens e conteúdo editorial nunca são registrados. Os registros permanecem após a revogação."
 
-msgid "plugins.generic.ojsbrMcp.audit.total"
+msgid "plugins.generic.lorenzoOjsMcp.audit.total"
 msgstr "{$total} registros"
 
-msgid "plugins.generic.ojsbrMcp.audit.by"
+msgid "plugins.generic.lorenzoOjsMcp.audit.by"
 msgstr "por {$name}"
 
-msgid "plugins.generic.ojsbrMcp.filter"
+msgid "plugins.generic.lorenzoOjsMcp.filter"
 msgstr "Filtrar"
 
-msgid "plugins.generic.ojsbrMcp.page"
+msgid "plugins.generic.lorenzoOjsMcp.page"
 msgstr "Página {$page} de {$pages}"
 
-msgid "plugins.generic.ojsbrMcp.result.success"
+msgid "plugins.generic.lorenzoOjsMcp.result.success"
 msgstr "sucesso"
 
-msgid "plugins.generic.ojsbrMcp.result.preview"
+msgid "plugins.generic.lorenzoOjsMcp.result.preview"
 msgstr "prévia"
 
-msgid "plugins.generic.ojsbrMcp.result.denied"
+msgid "plugins.generic.lorenzoOjsMcp.result.denied"
 msgstr "negado"
 
-msgid "plugins.generic.ojsbrMcp.result.invalid"
+msgid "plugins.generic.lorenzoOjsMcp.result.invalid"
 msgstr "inválido"
 
-msgid "plugins.generic.ojsbrMcp.result.error"
+msgid "plugins.generic.lorenzoOjsMcp.result.error"
 msgstr "erro"
 
-msgid "plugins.generic.ojsbrMcp.result.unauthenticated"
+msgid "plugins.generic.lorenzoOjsMcp.result.unauthenticated"
 msgstr "não autenticado"
 
-msgid "plugins.generic.ojsbrMcp.result.limited"
+msgid "plugins.generic.lorenzoOjsMcp.result.limited"
 msgstr "limite de taxa"
 
-msgid "plugins.generic.ojsbrMcp.connect.intro"
+msgid "plugins.generic.lorenzoOjsMcp.connect.intro"
 msgstr "Conecte qualquer cliente que fale MCP via Streamable HTTP com token Bearer. Use o endereço do site para todas as revistas da credencial, ou o da revista para trabalhar só nesta revista."
 
-msgid "plugins.generic.ojsbrMcp.connect.site"
+msgid "plugins.generic.lorenzoOjsMcp.connect.site"
 msgstr "Endereço do site (todas as revistas da credencial)"
 
-msgid "plugins.generic.ojsbrMcp.connect.journal"
+msgid "plugins.generic.lorenzoOjsMcp.connect.journal"
 msgstr "Endereço desta revista"
 
-msgid "plugins.generic.ojsbrMcp.connect.env"
+msgid "plugins.generic.lorenzoOjsMcp.connect.env"
 msgstr "Mantenha o token em uma variável de ambiente (OJS_MCP_TOKEN nos exemplos), nunca em arquivos versionados."
 
-msgid "plugins.generic.ojsbrMcp.connect.bridge"
+msgid "plugins.generic.lorenzoOjsMcp.connect.bridge"
 msgstr "(via mcp-remote)"
 
-msgid "plugins.generic.ojsbrMcp.connect.test"
+msgid "plugins.generic.lorenzoOjsMcp.connect.test"
 msgstr "Testar com curl"
 
-msgid "plugins.generic.ojsbrMcp.connect.headerFallback"
+msgid "plugins.generic.lorenzoOjsMcp.connect.headerFallback"
 msgstr "Se o servidor remover o cabeçalho Authorization (algumas configurações Apache/PHP-FPM), envie o token em X-MCP-Token, ou adicione ao .htaccess: SetEnvIf Authorization \"(.*)\" HTTP_AUTHORIZATION=$1"
 
-msgid "plugins.generic.ojsbrMcp.settings.allowEditors"
+msgid "plugins.generic.lorenzoOjsMcp.settings.allowEditors"
 msgstr "Editores de seção e assistentes desta revista podem criar credenciais para si"
 
-msgid "plugins.generic.ojsbrMcp.settings.allowEditors.help"
+msgid "plugins.generic.lorenzoOjsMcp.settings.allowEditors.help"
 msgstr "As credenciais agem como as próprias contas, então só alcançam as submissões em que estão designados."
 
-msgid "plugins.generic.ojsbrMcp.settings.site"
+msgid "plugins.generic.lorenzoOjsMcp.settings.site"
 msgstr "Configurações do site (administradores)"
 
-msgid "plugins.generic.ojsbrMcp.settings.rateLimit"
+msgid "plugins.generic.lorenzoOjsMcp.settings.rateLimit"
 msgstr "Chamadas de ferramenta por minuto por credencial (0 = sem limite)"
 
-msgid "plugins.generic.ojsbrMcp.settings.maxFileMb"
+msgid "plugins.generic.lorenzoOjsMcp.settings.maxFileMb"
 msgstr "Maior arquivo lido ou enviado por uma ferramenta (MB)"
 
-msgid "plugins.generic.ojsbrMcp.settings.siteReadOnly"
+msgid "plugins.generic.lorenzoOjsMcp.settings.siteReadOnly"
 msgstr "Configurações do site: {$rate} chamadas por minuto por credencial, arquivos até {$size} MB (alteradas pelo administrador do site)."
 
-msgid "plugins.generic.ojsbrMcp.settingsSaved"
+msgid "plugins.generic.lorenzoOjsMcp.settingsSaved"
 msgstr "Configurações salvas."
 
-msgid "plugins.generic.ojsbrMcp.category.dois"
+msgid "plugins.generic.lorenzoOjsMcp.category.dois"
 msgstr "DOIs"
 
-msgid "plugins.generic.ojsbrMcp.category.settings"
+msgid "plugins.generic.lorenzoOjsMcp.category.settings"
 msgstr "Configurações da revista"
 
-msgid "plugins.generic.ojsbrMcp.category.payments"
+msgid "plugins.generic.lorenzoOjsMcp.category.payments"
 msgstr "Pagamentos"
 
-msgid "plugins.generic.ojsbrMcp.tool.list_journals"
+msgid "plugins.generic.lorenzoOjsMcp.tool.list_journals"
 msgstr "Listar revistas"
 
-msgid "plugins.generic.ojsbrMcp.tool.list_journals.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.list_journals.description"
 msgstr "Revistas que a credencial pode usar e os papéis da conta em cada uma."
 
-msgid "plugins.generic.ojsbrMcp.tool.get_journal"
+msgid "plugins.generic.lorenzoOjsMcp.tool.get_journal"
 msgstr "Visão geral da revista"
 
-msgid "plugins.generic.ojsbrMcp.tool.get_journal.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.get_journal.description"
 msgstr "Seções, grupos de usuários, tipos de arquivo, padrões de avaliação e idiomas."
 
-msgid "plugins.generic.ojsbrMcp.tool.list_submissions"
+msgid "plugins.generic.lorenzoOjsMcp.tool.list_submissions"
 msgstr "Listar submissões"
 
-msgid "plugins.generic.ojsbrMcp.tool.list_submissions.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.list_submissions.description"
 msgstr "As listas do painel editorial, com filtros e paginação."
 
-msgid "plugins.generic.ojsbrMcp.tool.get_submission"
+msgid "plugins.generic.lorenzoOjsMcp.tool.get_submission"
 msgstr "Metadados da submissão"
 
-msgid "plugins.generic.ojsbrMcp.tool.get_submission.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.get_submission.description"
 msgstr "Título, resumo, palavras-chave, autores, seção, edição, licença, DOI e versões."
 
-msgid "plugins.generic.ojsbrMcp.tool.get_submission_workflow"
+msgid "plugins.generic.lorenzoOjsMcp.tool.get_submission_workflow"
 msgstr "Situação no fluxo"
 
-msgid "plugins.generic.ojsbrMcp.tool.get_submission_workflow.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.get_submission_workflow.description"
 msgstr "Etapa, rodadas, decisões tomadas, participantes e decisões disponíveis agora."
 
-msgid "plugins.generic.ojsbrMcp.tool.get_submission_history"
+msgid "plugins.generic.lorenzoOjsMcp.tool.get_submission_history"
 msgstr "Histórico de atividades"
 
-msgid "plugins.generic.ojsbrMcp.tool.get_submission_history.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.get_submission_history.description"
 msgstr "O histórico de atividades da submissão."
 
-msgid "plugins.generic.ojsbrMcp.tool.record_decision"
+msgid "plugins.generic.lorenzoOjsMcp.tool.record_decision"
 msgstr "Registrar decisão"
 
-msgid "plugins.generic.ojsbrMcp.tool.record_decision.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.record_decision.description"
 msgstr "Enviar para avaliação, solicitar modificações, aceitar, rejeitar, enviar para produção, recomendar; envia os e-mails da decisão."
 
-msgid "plugins.generic.ojsbrMcp.tool.assign_participant"
+msgid "plugins.generic.lorenzoOjsMcp.tool.assign_participant"
 msgstr "Designar participante"
 
-msgid "plugins.generic.ojsbrMcp.tool.assign_participant.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.assign_participant.description"
 msgstr "Designar editores, revisores de texto, diagramadores e outros para a submissão."
 
-msgid "plugins.generic.ojsbrMcp.tool.remove_participant"
+msgid "plugins.generic.lorenzoOjsMcp.tool.remove_participant"
 msgstr "Remover participante"
 
-msgid "plugins.generic.ojsbrMcp.tool.remove_participant.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.remove_participant.description"
 msgstr "Remover um participante da submissão."
 
-msgid "plugins.generic.ojsbrMcp.tool.list_reviews"
+msgid "plugins.generic.lorenzoOjsMcp.tool.list_reviews"
 msgstr "Listar avaliações"
 
-msgid "plugins.generic.ojsbrMcp.tool.list_reviews.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.list_reviews.description"
 msgstr "Rodadas e avaliadores, com situação, prazos e recomendações."
 
-msgid "plugins.generic.ojsbrMcp.tool.get_review"
+msgid "plugins.generic.lorenzoOjsMcp.tool.get_review"
 msgstr "Ler parecer"
 
-msgid "plugins.generic.ojsbrMcp.tool.get_review.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.get_review.description"
 msgstr "Comentários, respostas do formulário e arquivos de um parecer."
 
-msgid "plugins.generic.ojsbrMcp.tool.search_reviewers"
+msgid "plugins.generic.lorenzoOjsMcp.tool.search_reviewers"
 msgstr "Buscar avaliadores"
 
-msgid "plugins.generic.ojsbrMcp.tool.search_reviewers.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.search_reviewers.description"
 msgstr "Avaliadores com carga de trabalho, histórico, nota e interesses."
 
-msgid "plugins.generic.ojsbrMcp.tool.assign_reviewer"
+msgid "plugins.generic.lorenzoOjsMcp.tool.assign_reviewer"
 msgstr "Designar avaliador"
 
-msgid "plugins.generic.ojsbrMcp.tool.assign_reviewer.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.assign_reviewer.description"
 msgstr "Convidar um avaliador para a rodada atual, com prazos, método, arquivos e e-mail."
 
-msgid "plugins.generic.ojsbrMcp.tool.update_review_assignment"
+msgid "plugins.generic.lorenzoOjsMcp.tool.update_review_assignment"
 msgstr "Alterar prazos da avaliação"
 
-msgid "plugins.generic.ojsbrMcp.tool.update_review_assignment.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.update_review_assignment.description"
 msgstr "Alterar prazos, método, formulário ou arquivos visíveis de uma avaliação."
 
-msgid "plugins.generic.ojsbrMcp.tool.remind_reviewer"
+msgid "plugins.generic.lorenzoOjsMcp.tool.remind_reviewer"
 msgstr "Lembrar avaliador"
 
-msgid "plugins.generic.ojsbrMcp.tool.remind_reviewer.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.remind_reviewer.description"
 msgstr "Enviar um lembrete ao avaliador."
 
-msgid "plugins.generic.ojsbrMcp.tool.unassign_reviewer"
+msgid "plugins.generic.lorenzoOjsMcp.tool.unassign_reviewer"
 msgstr "Cancelar avaliador"
 
-msgid "plugins.generic.ojsbrMcp.tool.unassign_reviewer.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.unassign_reviewer.description"
 msgstr "Cancelar uma avaliação aceita ou remover um convite."
 
-msgid "plugins.generic.ojsbrMcp.tool.reinstate_reviewer"
+msgid "plugins.generic.lorenzoOjsMcp.tool.reinstate_reviewer"
 msgstr "Reintegrar avaliador"
 
-msgid "plugins.generic.ojsbrMcp.tool.reinstate_reviewer.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.reinstate_reviewer.description"
 msgstr "Reintegrar uma avaliação cancelada."
 
-msgid "plugins.generic.ojsbrMcp.tool.confirm_review"
+msgid "plugins.generic.lorenzoOjsMcp.tool.confirm_review"
 msgstr "Confirmar parecer"
 
-msgid "plugins.generic.ojsbrMcp.tool.confirm_review.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.confirm_review.description"
 msgstr "Marcar o parecer como lido, avaliar o avaliador e agradecer."
 
-msgid "plugins.generic.ojsbrMcp.tool.list_discussions"
+msgid "plugins.generic.lorenzoOjsMcp.tool.list_discussions"
 msgstr "Listar discussões"
 
-msgid "plugins.generic.ojsbrMcp.tool.list_discussions.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.list_discussions.description"
 msgstr "Discussões de uma submissão ou da revista inteira; abertas aguardando resposta."
 
-msgid "plugins.generic.ojsbrMcp.tool.get_discussion"
+msgid "plugins.generic.lorenzoOjsMcp.tool.get_discussion"
 msgstr "Ler discussão"
 
-msgid "plugins.generic.ojsbrMcp.tool.get_discussion.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.get_discussion.description"
 msgstr "Mensagens e arquivos de uma discussão."
 
-msgid "plugins.generic.ojsbrMcp.tool.create_discussion"
+msgid "plugins.generic.lorenzoOjsMcp.tool.create_discussion"
 msgstr "Iniciar discussão"
 
-msgid "plugins.generic.ojsbrMcp.tool.create_discussion.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.create_discussion.description"
 msgstr "Iniciar uma discussão com participantes da etapa; eles recebem e-mail."
 
-msgid "plugins.generic.ojsbrMcp.tool.reply_discussion"
+msgid "plugins.generic.lorenzoOjsMcp.tool.reply_discussion"
 msgstr "Responder discussão"
 
-msgid "plugins.generic.ojsbrMcp.tool.reply_discussion.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.reply_discussion.description"
 msgstr "Adicionar uma mensagem à discussão."
 
-msgid "plugins.generic.ojsbrMcp.tool.set_discussion_status"
+msgid "plugins.generic.lorenzoOjsMcp.tool.set_discussion_status"
 msgstr "Fechar ou reabrir discussão"
 
-msgid "plugins.generic.ojsbrMcp.tool.set_discussion_status.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.set_discussion_status.description"
 msgstr "Fechar ou reabrir uma discussão."
 
-msgid "plugins.generic.ojsbrMcp.tool.update_publication_metadata"
+msgid "plugins.generic.lorenzoOjsMcp.tool.update_publication_metadata"
 msgstr "Editar metadados"
 
-msgid "plugins.generic.ojsbrMcp.tool.update_publication_metadata.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.update_publication_metadata.description"
 msgstr "Alterar título, resumo, palavras-chave, seção, páginas, licença, referências."
 
-msgid "plugins.generic.ojsbrMcp.tool.update_contributor"
+msgid "plugins.generic.lorenzoOjsMcp.tool.update_contributor"
 msgstr "Editar contribuidor"
 
-msgid "plugins.generic.ojsbrMcp.tool.update_contributor.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.update_contributor.description"
 msgstr "Alterar nomes, e-mail, país e biografia de um autor."
 
-msgid "plugins.generic.ojsbrMcp.tool.publish_publication"
+msgid "plugins.generic.lorenzoOjsMcp.tool.publish_publication"
 msgstr "Agendar ou publicar"
 
-msgid "plugins.generic.ojsbrMcp.tool.publish_publication.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.publish_publication.description"
 msgstr "Agendar em uma edição ou publicar um artigo."
 
-msgid "plugins.generic.ojsbrMcp.tool.unpublish_publication"
+msgid "plugins.generic.lorenzoOjsMcp.tool.unpublish_publication"
 msgstr "Despublicar"
 
-msgid "plugins.generic.ojsbrMcp.tool.unpublish_publication.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.unpublish_publication.description"
 msgstr "Retirar do site uma versão publicada ou agendada."
 
-msgid "plugins.generic.ojsbrMcp.tool.create_publication_version"
+msgid "plugins.generic.lorenzoOjsMcp.tool.create_publication_version"
 msgstr "Nova versão"
 
-msgid "plugins.generic.ojsbrMcp.tool.create_publication_version.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.create_publication_version.description"
 msgstr "Criar uma nova versão de um artigo publicado."
 
-msgid "plugins.generic.ojsbrMcp.tool.list_submission_files"
+msgid "plugins.generic.lorenzoOjsMcp.tool.list_submission_files"
 msgstr "Listar arquivos"
 
-msgid "plugins.generic.ojsbrMcp.tool.list_submission_files.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.list_submission_files.description"
 msgstr "Arquivos da submissão por etapa."
 
-msgid "plugins.generic.ojsbrMcp.tool.get_submission_file"
+msgid "plugins.generic.lorenzoOjsMcp.tool.get_submission_file"
 msgstr "Ler arquivo"
 
-msgid "plugins.generic.ojsbrMcp.tool.get_submission_file.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.get_submission_file.description"
 msgstr "O texto de um arquivo (PDF, Word...) ou o próprio arquivo."
 
-msgid "plugins.generic.ojsbrMcp.tool.upload_submission_file"
+msgid "plugins.generic.lorenzoOjsMcp.tool.upload_submission_file"
 msgstr "Enviar arquivo"
 
-msgid "plugins.generic.ojsbrMcp.tool.upload_submission_file.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.upload_submission_file.description"
 msgstr "Enviar um arquivo para uma etapa da submissão."
 
-msgid "plugins.generic.ojsbrMcp.tool.create_galley"
+msgid "plugins.generic.lorenzoOjsMcp.tool.create_galley"
 msgstr "Criar composição"
 
-msgid "plugins.generic.ojsbrMcp.tool.create_galley.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.create_galley.description"
 msgstr "Adicionar uma composição final (PDF, HTML...) na produção."
 
-msgid "plugins.generic.ojsbrMcp.tool.list_issues"
+msgid "plugins.generic.lorenzoOjsMcp.tool.list_issues"
 msgstr "Listar edições"
 
-msgid "plugins.generic.ojsbrMcp.tool.list_issues.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.list_issues.description"
 msgstr "Edições publicadas e futuras."
 
-msgid "plugins.generic.ojsbrMcp.tool.get_issue"
+msgid "plugins.generic.lorenzoOjsMcp.tool.get_issue"
 msgstr "Sumário da edição"
 
-msgid "plugins.generic.ojsbrMcp.tool.get_issue.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.get_issue.description"
 msgstr "O sumário de uma edição."
 
-msgid "plugins.generic.ojsbrMcp.tool.create_issue"
+msgid "plugins.generic.lorenzoOjsMcp.tool.create_issue"
 msgstr "Criar edição"
 
-msgid "plugins.generic.ojsbrMcp.tool.create_issue.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.create_issue.description"
 msgstr "Criar uma edição futura."
 
-msgid "plugins.generic.ojsbrMcp.tool.publish_issue"
+msgid "plugins.generic.lorenzoOjsMcp.tool.publish_issue"
 msgstr "Publicar edição"
 
-msgid "plugins.generic.ojsbrMcp.tool.publish_issue.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.publish_issue.description"
 msgstr "Publicar uma edição e seus artigos agendados."
 
-msgid "plugins.generic.ojsbrMcp.tool.list_dois"
+msgid "plugins.generic.lorenzoOjsMcp.tool.list_dois"
 msgstr "Listar DOIs"
 
-msgid "plugins.generic.ojsbrMcp.tool.list_dois.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.list_dois.description"
 msgstr "DOIs dos artigos e a situação do depósito."
 
-msgid "plugins.generic.ojsbrMcp.tool.assign_dois"
+msgid "plugins.generic.lorenzoOjsMcp.tool.assign_dois"
 msgstr "Atribuir DOIs"
 
-msgid "plugins.generic.ojsbrMcp.tool.assign_dois.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.assign_dois.description"
 msgstr "Criar os DOIs das submissões."
 
-msgid "plugins.generic.ojsbrMcp.tool.deposit_dois"
+msgid "plugins.generic.lorenzoOjsMcp.tool.deposit_dois"
 msgstr "Depositar DOIs"
 
-msgid "plugins.generic.ojsbrMcp.tool.deposit_dois.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.deposit_dois.description"
 msgstr "Depositar DOIs na agência configurada (Crossref, DataCite...)."
 
-msgid "plugins.generic.ojsbrMcp.tool.mark_dois"
+msgid "plugins.generic.lorenzoOjsMcp.tool.mark_dois"
 msgstr "Marcar situação do DOI"
 
-msgid "plugins.generic.ojsbrMcp.tool.mark_dois.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.mark_dois.description"
 msgstr "Marcar DOIs como registrados, não registrados ou desatualizados."
 
-msgid "plugins.generic.ojsbrMcp.tool.search_users"
+msgid "plugins.generic.lorenzoOjsMcp.tool.search_users"
 msgstr "Buscar usuários"
 
-msgid "plugins.generic.ojsbrMcp.tool.search_users.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.search_users.description"
 msgstr "Pessoas da revista e seus grupos de usuários."
 
-msgid "plugins.generic.ojsbrMcp.tool.get_user"
+msgid "plugins.generic.lorenzoOjsMcp.tool.get_user"
 msgstr "Perfil do usuário"
 
-msgid "plugins.generic.ojsbrMcp.tool.get_user.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.get_user.description"
 msgstr "Perfil, papéis e situação de uma conta."
 
-msgid "plugins.generic.ojsbrMcp.tool.invite_user"
+msgid "plugins.generic.lorenzoOjsMcp.tool.invite_user"
 msgstr "Convidar para papéis"
 
-msgid "plugins.generic.ojsbrMcp.tool.invite_user.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.invite_user.description"
 msgstr "Convidar uma pessoa para papéis por e-mail (convite do OJS)."
 
-msgid "plugins.generic.ojsbrMcp.tool.assign_user_roles"
+msgid "plugins.generic.lorenzoOjsMcp.tool.assign_user_roles"
 msgstr "Adicionar papéis"
 
-msgid "plugins.generic.ojsbrMcp.tool.assign_user_roles.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.assign_user_roles.description"
 msgstr "Incluir uma conta existente em grupos de usuários."
 
-msgid "plugins.generic.ojsbrMcp.tool.remove_user_roles"
+msgid "plugins.generic.lorenzoOjsMcp.tool.remove_user_roles"
 msgstr "Remover papéis"
 
-msgid "plugins.generic.ojsbrMcp.tool.remove_user_roles.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.remove_user_roles.description"
 msgstr "Encerrar a participação de uma pessoa em grupos de usuários."
 
-msgid "plugins.generic.ojsbrMcp.tool.set_user_status"
+msgid "plugins.generic.lorenzoOjsMcp.tool.set_user_status"
 msgstr "Desativar ou ativar conta"
 
-msgid "plugins.generic.ojsbrMcp.tool.set_user_status.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.set_user_status.description"
 msgstr "Desativar ou reativar uma conta."
 
-msgid "plugins.generic.ojsbrMcp.tool.update_user"
+msgid "plugins.generic.lorenzoOjsMcp.tool.update_user"
 msgstr "Editar conta"
 
-msgid "plugins.generic.ojsbrMcp.tool.update_user.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.update_user.description"
 msgstr "Alterar nomes, e-mail, afiliação e interesses de uma conta."
 
-msgid "plugins.generic.ojsbrMcp.tool.get_journal_settings"
+msgid "plugins.generic.lorenzoOjsMcp.tool.get_journal_settings"
 msgstr "Ler configurações da revista"
 
-msgid "plugins.generic.ojsbrMcp.tool.get_journal_settings.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.get_journal_settings.description"
 msgstr "Textos, políticas, diretrizes, contato, ISSN e padrões de avaliação."
 
-msgid "plugins.generic.ojsbrMcp.tool.update_journal_settings"
+msgid "plugins.generic.lorenzoOjsMcp.tool.update_journal_settings"
 msgstr "Alterar configurações da revista"
 
-msgid "plugins.generic.ojsbrMcp.tool.update_journal_settings.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.update_journal_settings.description"
 msgstr "Alterar textos, políticas, contato, ISSN, padrões de avaliação e prefixo DOI."
 
-msgid "plugins.generic.ojsbrMcp.tool.create_section"
+msgid "plugins.generic.lorenzoOjsMcp.tool.create_section"
 msgstr "Criar seção"
 
-msgid "plugins.generic.ojsbrMcp.tool.create_section.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.create_section.description"
 msgstr "Criar uma seção da revista."
 
-msgid "plugins.generic.ojsbrMcp.tool.update_section"
+msgid "plugins.generic.lorenzoOjsMcp.tool.update_section"
 msgstr "Alterar seção"
 
-msgid "plugins.generic.ojsbrMcp.tool.update_section.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.update_section.description"
 msgstr "Alterar uma seção da revista."
 
-msgid "plugins.generic.ojsbrMcp.tool.get_payment_settings"
+msgid "plugins.generic.lorenzoOjsMcp.tool.get_payment_settings"
 msgstr "Configurações de pagamento"
 
-msgid "plugins.generic.ojsbrMcp.tool.get_payment_settings.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.get_payment_settings.description"
 msgstr "Pagamentos ativos, moeda, taxas e método de pagamento."
 
-msgid "plugins.generic.ojsbrMcp.tool.update_payment_settings"
+msgid "plugins.generic.lorenzoOjsMcp.tool.update_payment_settings"
 msgstr "Alterar pagamentos"
 
-msgid "plugins.generic.ojsbrMcp.tool.update_payment_settings.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.update_payment_settings.description"
 msgstr "Ativar ou desativar pagamentos, moeda, taxas e método."
 
-msgid "plugins.generic.ojsbrMcp.tool.list_payments"
+msgid "plugins.generic.lorenzoOjsMcp.tool.list_payments"
 msgstr "Listar pagamentos"
 
-msgid "plugins.generic.ojsbrMcp.tool.list_payments.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.list_payments.description"
 msgstr "Pagamentos concluídos da revista."
 
-msgid "plugins.generic.ojsbrMcp.tool.set_publication_fee_status"
+msgid "plugins.generic.lorenzoOjsMcp.tool.set_publication_fee_status"
 msgstr "Taxa de publicação"
 
-msgid "plugins.generic.ojsbrMcp.tool.set_publication_fee_status.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.set_publication_fee_status.description"
 msgstr "Registrar a taxa de publicação da submissão como paga, isenta ou não paga."
 
-msgid "plugins.generic.ojsbrMcp.tool.get_editorial_stats"
+msgid "plugins.generic.lorenzoOjsMcp.tool.get_editorial_stats"
 msgstr "Atividade editorial"
 
-msgid "plugins.generic.ojsbrMcp.tool.get_editorial_stats.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.get_editorial_stats.description"
 msgstr "Submissões recebidas, aceitas, rejeitadas, dias até a decisão, taxas."
 
-msgid "plugins.generic.ojsbrMcp.tool.get_publication_stats"
+msgid "plugins.generic.lorenzoOjsMcp.tool.get_publication_stats"
 msgstr "Acessos e downloads"
 
-msgid "plugins.generic.ojsbrMcp.tool.get_publication_stats.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.get_publication_stats.description"
 msgstr "Visualizações de resumos e downloads de composições."
 
-msgid "plugins.generic.ojsbrMcp.category.plugins"
+msgid "plugins.generic.lorenzoOjsMcp.category.plugins"
 msgstr "Plugins"
 
-msgid "plugins.generic.ojsbrMcp.category.ojsbr"
+msgid "plugins.generic.lorenzoOjsMcp.category.ojsbr"
 msgstr "Plugins OJSBR"
 
-msgid "plugins.generic.ojsbrMcp.tool.list_plugins"
+msgid "plugins.generic.lorenzoOjsMcp.tool.list_plugins"
 msgstr "Listar plugins"
 
-msgid "plugins.generic.ojsbrMcp.tool.list_plugins.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.list_plugins.description"
 msgstr "Plugins instalados, se cada um está ativo na revista e as ferramentas MCP de cada um."
 
-msgid "plugins.generic.ojsbrMcp.tool.set_plugin_enabled"
+msgid "plugins.generic.lorenzoOjsMcp.tool.set_plugin_enabled"
 msgstr "Ativar ou desativar plugin"
 
-msgid "plugins.generic.ojsbrMcp.tool.set_plugin_enabled.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.set_plugin_enabled.description"
 msgstr "Ativar ou desativar um plugin na revista."
 
-msgid "plugins.generic.ojsbrMcp.tool.get_plugin_settings"
+msgid "plugins.generic.lorenzoOjsMcp.tool.get_plugin_settings"
 msgstr "Configurações do plugin"
 
-msgid "plugins.generic.ojsbrMcp.tool.get_plugin_settings.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.get_plugin_settings.description"
 msgstr "As configurações de um plugin na revista (segredos ocultos)."
 
-msgid "plugins.generic.ojsbrMcp.tool.update_plugin_settings"
+msgid "plugins.generic.lorenzoOjsMcp.tool.update_plugin_settings"
 msgstr "Alterar configurações do plugin"
 
-msgid "plugins.generic.ojsbrMcp.tool.update_plugin_settings.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.update_plugin_settings.description"
 msgstr "Alterar configurações de um plugin (nunca segredos)."
 
-msgid "plugins.generic.ojsbrMcp.tool.set_active_theme"
+msgid "plugins.generic.lorenzoOjsMcp.tool.set_active_theme"
 msgstr "Trocar tema"
 
-msgid "plugins.generic.ojsbrMcp.tool.set_active_theme.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.set_active_theme.description"
 msgstr "Trocar o tema da revista."
 
-msgid "plugins.generic.ojsbrMcp.tool.check_submission_requirements"
+msgid "plugins.generic.lorenzoOjsMcp.tool.check_submission_requirements"
 msgstr "Verificar requisitos da submissão"
 
-msgid "plugins.generic.ojsbrMcp.tool.check_submission_requirements.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.check_submission_requirements.description"
 msgstr "O que falta na submissão (metadados, idiomas, arquivos, contribuidores), incluindo regras de plugins."
 
-msgid "plugins.generic.ojsbrMcp.tool.blind_review_check"
+msgid "plugins.generic.lorenzoOjsMcp.tool.blind_review_check"
 msgstr "Verificar anonimato dos arquivos"
 
-msgid "plugins.generic.ojsbrMcp.tool.blind_review_check.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.blind_review_check.description"
 msgstr "blindReviewGuard: encontra o que identifica os autores nos arquivos de avaliação, sem alterá-los."
 
-msgid "plugins.generic.ojsbrMcp.tool.blind_review_history"
+msgid "plugins.generic.lorenzoOjsMcp.tool.blind_review_history"
 msgstr "Histórico da verificação de anonimato"
 
-msgid "plugins.generic.ojsbrMcp.tool.blind_review_history.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.blind_review_history.description"
 msgstr "blindReviewGuard: achados e limpezas registrados na submissão."
 
-msgid "plugins.generic.ojsbrMcp.tool.article_citations"
+msgid "plugins.generic.lorenzoOjsMcp.tool.article_citations"
 msgstr "Citações de um artigo"
 
-msgid "plugins.generic.ojsbrMcp.tool.article_citations.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.article_citations.description"
 msgstr "citations: quem cita o artigo (Crossref, Scopus, Europe PMC)."
 
-msgid "plugins.generic.ojsbrMcp.tool.coauthors_sync"
+msgid "plugins.generic.lorenzoOjsMcp.tool.coauthors_sync"
 msgstr "Coautores como participantes"
 
-msgid "plugins.generic.ojsbrMcp.tool.coauthors_sync.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.coauthors_sync.description"
 msgstr "coAuthorParticipants: torna os coautores participantes do fluxo."
 
-msgid "plugins.generic.ojsbrMcp.tool.coauthors_log"
+msgid "plugins.generic.lorenzoOjsMcp.tool.coauthors_log"
 msgstr "Registro de coautores"
 
-msgid "plugins.generic.ojsbrMcp.tool.coauthors_log.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.coauthors_log.description"
 msgstr "coAuthorParticipants: contas, designações e e-mails feitos para coautores."
 
-msgid "plugins.generic.ojsbrMcp.tool.coauthors_retry_emails"
+msgid "plugins.generic.lorenzoOjsMcp.tool.coauthors_retry_emails"
 msgstr "Reenviar e-mails a coautores"
 
-msgid "plugins.generic.ojsbrMcp.tool.coauthors_retry_emails.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.coauthors_retry_emails.description"
 msgstr "coAuthorParticipants: reenvia os e-mails que falharam."
 
-msgid "plugins.generic.ojsbrMcp.tool.split_keywords"
+msgid "plugins.generic.lorenzoOjsMcp.tool.split_keywords"
 msgstr "Separar palavras-chave coladas"
 
-msgid "plugins.generic.ojsbrMcp.tool.split_keywords.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.split_keywords.description"
 msgstr "controlledVocabSplitter: separa em termos as palavras-chave digitadas numa linha."
 
-msgid "plugins.generic.ojsbrMcp.tool.conference_issue_event"
+msgid "plugins.generic.lorenzoOjsMcp.tool.conference_issue_event"
 msgstr "Dados do evento da edição"
 
-msgid "plugins.generic.ojsbrMcp.tool.conference_issue_event.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.conference_issue_event.description"
 msgstr "crossrefConference: dados do evento de uma edição depositada como anais."
 
-msgid "plugins.generic.ojsbrMcp.tool.galley_doi_check"
+msgid "plugins.generic.lorenzoOjsMcp.tool.galley_doi_check"
 msgstr "DOIs das composições"
 
-msgid "plugins.generic.ojsbrMcp.tool.galley_doi_check.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.galley_doi_check.description"
 msgstr "crossrefGalleyDoi: quais composições são depositadas com DOI próprio."
 
-msgid "plugins.generic.ojsbrMcp.tool.custom_metadata_get"
+msgid "plugins.generic.lorenzoOjsMcp.tool.custom_metadata_get"
 msgstr "Campos extras de metadados"
 
-msgid "plugins.generic.ojsbrMcp.tool.custom_metadata_get.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.custom_metadata_get.description"
 msgstr "customMetadata: os campos extras da revista e seus valores."
 
-msgid "plugins.generic.ojsbrMcp.tool.custom_metadata_set"
+msgid "plugins.generic.lorenzoOjsMcp.tool.custom_metadata_set"
 msgstr "Preencher metadados extras"
 
-msgid "plugins.generic.ojsbrMcp.tool.custom_metadata_set.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.custom_metadata_set.description"
 msgstr "customMetadata: preenche campos extras de uma versão."
 
-msgid "plugins.generic.ojsbrMcp.tool.most_read_articles"
+msgid "plugins.generic.lorenzoOjsMcp.tool.most_read_articles"
 msgstr "Artigos mais lidos"
 
-msgid "plugins.generic.ojsbrMcp.tool.most_read_articles.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.most_read_articles.description"
 msgstr "mostRead: os artigos mais lidos do período."
 
-msgid "plugins.generic.ojsbrMcp.tool.jats_galley"
+msgid "plugins.generic.lorenzoOjsMcp.tool.jats_galley"
 msgstr "Composição JATS"
 
-msgid "plugins.generic.ojsbrMcp.tool.jats_galley.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.jats_galley.description"
 msgstr "ojsbrJatsViewer: verifica uma composição XML e renova sua exibição."
 
-msgid "plugins.generic.ojsbrMcp.tool.reviewer_link_audit"
+msgid "plugins.generic.lorenzoOjsMcp.tool.reviewer_link_audit"
 msgstr "Auditoria dos links de avaliador"
 
-msgid "plugins.generic.ojsbrMcp.tool.reviewer_link_audit.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.reviewer_link_audit.description"
 msgstr "ojsbrReviewerMagicLink: acessos com um clique e validade dos links."
 
-msgid "plugins.generic.ojsbrMcp.tool.search_articles"
+msgid "plugins.generic.lorenzoOjsMcp.tool.search_articles"
 msgstr "Buscar artigos publicados"
 
-msgid "plugins.generic.ojsbrMcp.tool.search_articles.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.search_articles.description"
 msgstr "ojsbrSearch: busca de texto completo e ranqueada nos artigos publicados."
 
-msgid "plugins.generic.ojsbrMcp.tool.search_index_status"
+msgid "plugins.generic.lorenzoOjsMcp.tool.search_index_status"
 msgstr "Situação do índice de busca"
 
-msgid "plugins.generic.ojsbrMcp.tool.search_index_status.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.search_index_status.description"
 msgstr "ojsbrSearch: estado do índice, artigos faltando e últimas 24 horas."
 
-msgid "plugins.generic.ojsbrMcp.tool.search_index_rebuild"
+msgid "plugins.generic.lorenzoOjsMcp.tool.search_index_rebuild"
 msgstr "Reconstruir índice de busca"
 
-msgid "plugins.generic.ojsbrMcp.tool.search_index_rebuild.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.search_index_rebuild.description"
 msgstr "ojsbrSearch: reconstrói o índice, indexa um artigo ou limpa o cache."
 
-msgid "plugins.generic.ojsbrMcp.tool.service_orders_list"
+msgid "plugins.generic.lorenzoOjsMcp.tool.service_orders_list"
 msgstr "Ordens de serviço OJSBR"
 
-msgid "plugins.generic.ojsbrMcp.tool.service_orders_list.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.service_orders_list.description"
 msgstr "ojsbrServices: as ordens de marcação JATS das submissões."
 
-msgid "plugins.generic.ojsbrMcp.tool.service_order_get"
+msgid "plugins.generic.lorenzoOjsMcp.tool.service_order_get"
 msgstr "Atualizar ordem de serviço"
 
-msgid "plugins.generic.ojsbrMcp.tool.service_order_get.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.service_order_get.description"
 msgstr "ojsbrServices: consulta uma ordem no conector OJSBR."
 
-msgid "plugins.generic.ojsbrMcp.tool.service_order_create"
+msgid "plugins.generic.lorenzoOjsMcp.tool.service_order_create"
 msgstr "Criar ordem de serviço"
 
-msgid "plugins.generic.ojsbrMcp.tool.service_order_create.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.service_order_create.description"
 msgstr "ojsbrServices: cria uma ordem de marcação JATS (pode ser cobrada)."
 
-msgid "plugins.generic.ojsbrMcp.tool.sitemap"
+msgid "plugins.generic.lorenzoOjsMcp.tool.sitemap"
 msgstr "Sitemap"
 
-msgid "plugins.generic.ojsbrMcp.tool.sitemap.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.sitemap.description"
 msgstr "ojsbrSitemap: situação e regeneração do sitemap."
 
-msgid "plugins.generic.ojsbrMcp.tool.set_submission_date"
+msgid "plugins.generic.lorenzoOjsMcp.tool.set_submission_date"
 msgstr "Alterar data de submissão"
 
-msgid "plugins.generic.ojsbrMcp.tool.set_submission_date.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.set_submission_date.description"
 msgstr "ojsbrSubmissionDate: corrige a data em que a submissão foi enviada."
 
-msgid "plugins.generic.ojsbrMcp.tool.queue_report_summary"
+msgid "plugins.generic.lorenzoOjsMcp.tool.queue_report_summary"
 msgstr "Relatório da fila: totais"
 
-msgid "plugins.generic.ojsbrMcp.tool.queue_report_summary.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.queue_report_summary.description"
 msgstr "ojsbrSubmissionQueueReport: totais das listas do painel e das situações."
 
-msgid "plugins.generic.ojsbrMcp.tool.queue_report_rows"
+msgid "plugins.generic.lorenzoOjsMcp.tool.queue_report_rows"
 msgstr "Relatório da fila: linhas"
 
-msgid "plugins.generic.ojsbrMcp.tool.queue_report_rows.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.queue_report_rows.description"
 msgstr "ojsbrSubmissionQueueReport: submissões com editores, avaliadores e prazos."
 
-msgid "plugins.generic.ojsbrMcp.tool.newsletter_list"
+msgid "plugins.generic.lorenzoOjsMcp.tool.newsletter_list"
 msgstr "Listar newsletters"
 
-msgid "plugins.generic.ojsbrMcp.tool.newsletter_list.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.newsletter_list.description"
 msgstr "Newsletters e seus envios."
 
-msgid "plugins.generic.ojsbrMcp.tool.newsletter_get"
+msgid "plugins.generic.lorenzoOjsMcp.tool.newsletter_get"
 msgstr "Ler newsletter"
 
-msgid "plugins.generic.ojsbrMcp.tool.newsletter_get.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.newsletter_get.description"
 msgstr "Uma newsletter com público, conteúdos e envios."
 
-msgid "plugins.generic.ojsbrMcp.tool.newsletter_save_draft"
+msgid "plugins.generic.lorenzoOjsMcp.tool.newsletter_save_draft"
 msgstr "Escrever rascunho de newsletter"
 
-msgid "plugins.generic.ojsbrMcp.tool.newsletter_save_draft.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.newsletter_save_draft.description"
 msgstr "Criar ou alterar um rascunho de newsletter."
 
-msgid "plugins.generic.ojsbrMcp.tool.newsletter_recipients"
+msgid "plugins.generic.lorenzoOjsMcp.tool.newsletter_recipients"
 msgstr "Contar destinatários"
 
-msgid "plugins.generic.ojsbrMcp.tool.newsletter_recipients.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.newsletter_recipients.description"
 msgstr "Quantas pessoas a newsletter alcançaria."
 
-msgid "plugins.generic.ojsbrMcp.tool.newsletter_send"
+msgid "plugins.generic.lorenzoOjsMcp.tool.newsletter_send"
 msgstr "Enviar newsletter"
 
-msgid "plugins.generic.ojsbrMcp.tool.newsletter_send.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.newsletter_send.description"
 msgstr "Iniciar o envio de uma newsletter (não pode ser desfeito)."
 
-msgid "plugins.generic.ojsbrMcp.tool.newsletter_cancel"
+msgid "plugins.generic.lorenzoOjsMcp.tool.newsletter_cancel"
 msgstr "Cancelar newsletter"
 
-msgid "plugins.generic.ojsbrMcp.tool.newsletter_cancel.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.newsletter_cancel.description"
 msgstr "Cancelar um rascunho ou envio."
 
-msgid "plugins.generic.ojsbrMcp.tool.set_contributor_orcid"
+msgid "plugins.generic.lorenzoOjsMcp.tool.set_contributor_orcid"
 msgstr "Definir ORCID do contribuidor"
 
-msgid "plugins.generic.ojsbrMcp.tool.set_contributor_orcid.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.set_contributor_orcid.description"
 msgstr "orcidManualEntry: informa um ORCID verificado para o contribuidor."
 
-msgid "plugins.generic.ojsbrMcp.tool.preservation_status"
+msgid "plugins.generic.lorenzoOjsMcp.tool.preservation_status"
 msgstr "Preservação (PKP PN)"
 
-msgid "plugins.generic.ojsbrMcp.tool.preservation_status.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.preservation_status.description"
 msgstr "pln: prontidão para preservação e depósitos."
 
-msgid "plugins.generic.ojsbrMcp.tool.preservation_reset_deposit"
+msgid "plugins.generic.lorenzoOjsMcp.tool.preservation_reset_deposit"
 msgstr "Reenviar depósito"
 
-msgid "plugins.generic.ojsbrMcp.tool.preservation_reset_deposit.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.preservation_reset_deposit.description"
 msgstr "pln: coloca um depósito na fila de novo."
 
-msgid "plugins.generic.ojsbrMcp.tool.articles_by_same_author"
+msgid "plugins.generic.lorenzoOjsMcp.tool.articles_by_same_author"
 msgstr "Artigos do mesmo autor"
 
-msgid "plugins.generic.ojsbrMcp.tool.articles_by_same_author.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.articles_by_same_author.description"
 msgstr "recommendByAuthor: outros artigos dos autores de um artigo."
 
-msgid "plugins.generic.ojsbrMcp.tool.similar_articles"
+msgid "plugins.generic.lorenzoOjsMcp.tool.similar_articles"
 msgstr "Artigos semelhantes"
 
-msgid "plugins.generic.ojsbrMcp.tool.similar_articles.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.similar_articles.description"
 msgstr "recommendBySimilarity: artigos semelhantes, também para submissões em avaliação."
 
-msgid "plugins.generic.ojsbrMcp.tool.reviewer_directory_search"
+msgid "plugins.generic.lorenzoOjsMcp.tool.reviewer_directory_search"
 msgstr "Diretório de avaliadores"
 
-msgid "plugins.generic.ojsbrMcp.tool.reviewer_directory_search.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.reviewer_directory_search.description"
 msgstr "reviewerDirectory: avaliadores com carga, taxas e situação."
 
-msgid "plugins.generic.ojsbrMcp.tool.reviewer_roster"
+msgid "plugins.generic.lorenzoOjsMcp.tool.reviewer_roster"
 msgstr "Nominata de avaliadores"
 
-msgid "plugins.generic.ojsbrMcp.tool.reviewer_roster.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.reviewer_roster.description"
 msgstr "reviewerDirectory: avaliadores que concluíram pareceres no período ou edição."
 
-msgid "plugins.generic.ojsbrMcp.tool.reviewers_lattes"
+msgid "plugins.generic.lorenzoOjsMcp.tool.reviewers_lattes"
 msgstr "Avaliadores e Lattes"
 
-msgid "plugins.generic.ojsbrMcp.tool.reviewers_lattes.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.reviewers_lattes.description"
 msgstr "reviewerLattes: avaliadores com ou sem currículo Lattes."
 
-msgid "plugins.generic.ojsbrMcp.tool.set_reviewer_lattes"
+msgid "plugins.generic.lorenzoOjsMcp.tool.set_reviewer_lattes"
 msgstr "Definir link do Lattes"
 
-msgid "plugins.generic.ojsbrMcp.tool.set_reviewer_lattes.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.set_reviewer_lattes.description"
 msgstr "reviewerLattes: salva um link Lattes validado."
 
-msgid "plugins.generic.ojsbrMcp.tool.reviewer_recommendation_options"
+msgid "plugins.generic.lorenzoOjsMcp.tool.reviewer_recommendation_options"
 msgstr "Opções de recomendação"
 
-msgid "plugins.generic.ojsbrMcp.tool.reviewer_recommendation_options.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.reviewer_recommendation_options.description"
 msgstr "reviewerRecommendationManager: rótulos de recomendação da revista e uso."
 
-msgid "plugins.generic.ojsbrMcp.tool.share_buttons"
+msgid "plugins.generic.lorenzoOjsMcp.tool.share_buttons"
 msgstr "Botões de compartilhamento"
 
-msgid "plugins.generic.ojsbrMcp.tool.share_buttons.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.share_buttons.description"
 msgstr "shariff: consultar ou alterar os botões de compartilhamento."
 
-msgid "plugins.generic.ojsbrMcp.tool.editorial_team_text"
+msgid "plugins.generic.lorenzoOjsMcp.tool.editorial_team_text"
 msgstr "Página da equipe editorial"
 
-msgid "plugins.generic.ojsbrMcp.tool.editorial_team_text.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.editorial_team_text.description"
 msgstr "staticEditorialTeam: consultar ou substituir o texto da equipe editorial."
 
-msgid "plugins.generic.ojsbrMcp.tool.article_view_counts"
+msgid "plugins.generic.lorenzoOjsMcp.tool.article_view_counts"
 msgstr "Acessos e downloads de artigos"
 
-msgid "plugins.generic.ojsbrMcp.tool.article_view_counts.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.article_view_counts.description"
 msgstr "viewcounter: acessos e downloads mostrados aos leitores."
 
-msgid "plugins.generic.ojsbrMcp.tool.visitors_by_country"
+msgid "plugins.generic.lorenzoOjsMcp.tool.visitors_by_country"
 msgstr "Acessos por país"
 
-msgid "plugins.generic.ojsbrMcp.tool.visitors_by_country.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.visitors_by_country.description"
 msgstr "visitorMap: acessos por país em um período."
 
-msgid "plugins.generic.ojsbrMcp.tool.visitor_map_aggregate"
+msgid "plugins.generic.lorenzoOjsMcp.tool.visitor_map_aggregate"
 msgstr "Atualizar mapa de visitantes"
 
-msgid "plugins.generic.ojsbrMcp.tool.visitor_map_aggregate.description"
+msgid "plugins.generic.lorenzoOjsMcp.tool.visitor_map_aggregate.description"
 msgstr "visitorMap: agrega as estatísticas de acesso agora."
 
-msgid "plugins.generic.ojsbrMcp.tool.pluginInactive"
+msgid "plugins.generic.lorenzoOjsMcp.tool.pluginInactive"
 msgstr "{$plugin} inativo nesta revista"
 
-msgid "plugins.generic.ojsbrMcp.tools.pluginsHelp"
+msgid "plugins.generic.lorenzoOjsMcp.tools.pluginsHelp"
 msgstr "As ferramentas de plugins OJSBR só funcionam nas revistas onde o plugin está instalado e ativo."

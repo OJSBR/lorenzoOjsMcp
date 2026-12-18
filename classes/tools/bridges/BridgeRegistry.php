@@ -1,7 +1,7 @@
 <?php
 
 /**
- * @file plugins/generic/ojsbrMcp/classes/tools/bridges/BridgeRegistry.php
+ * @file plugins/generic/lorenzoOjsMcp/classes/tools/bridges/BridgeRegistry.php
  *
  * Copyright (c) 2026 OJSBR (https://ojsbr.com)
  * Distributed under the GNU GPL v3. For full terms see the file docs/COPYING.
@@ -12,9 +12,9 @@
  *  can enable them); each one runs only where its plugin is installed and on.
  */
 
-namespace APP\plugins\generic\ojsbrMcp\classes\tools\bridges;
+namespace APP\plugins\generic\lorenzoOjsMcp\classes\tools\bridges;
 
-use APP\plugins\generic\ojsbrMcp\classes\mcp\ToolDefinition;
+use APP\plugins\generic\lorenzoOjsMcp\classes\mcp\ToolDefinition;
 use Illuminate\Support\Facades\DB;
 use PKP\plugins\PluginRegistry;
 

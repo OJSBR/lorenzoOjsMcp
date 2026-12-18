@@ -1,7 +1,7 @@
 <?php
 
 /**
- * @file plugins/generic/ojsbrMcp/classes/security/Credential.php
+ * @file plugins/generic/lorenzoOjsMcp/classes/security/Credential.php
  *
  * Copyright (c) 2026 OJSBR (https://ojsbr.com)
  * Distributed under the GNU GPL v3. For full terms see the file docs/COPYING.
@@ -12,7 +12,7 @@
  *  may use. It can only narrow what the account may do in OJS, never widen it.
  */
 
-namespace APP\plugins\generic\ojsbrMcp\classes\security;
+namespace APP\plugins\generic\lorenzoOjsMcp\classes\security;
 
 class Credential
 {

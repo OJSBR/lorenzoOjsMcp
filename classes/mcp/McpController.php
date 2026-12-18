@@ -1,7 +1,7 @@
 <?php
 
 /**
- * @file plugins/generic/ojsbrMcp/classes/mcp/McpController.php
+ * @file plugins/generic/lorenzoOjsMcp/classes/mcp/McpController.php
  *
  * Copyright (c) 2026 OJSBR (https://ojsbr.com)
  * Distributed under the GNU GPL v3. For full terms see the file docs/COPYING.
@@ -17,9 +17,9 @@
  *  authorised by the session the server builds from the credential, at every request.
  */
 
-namespace APP\plugins\generic\ojsbrMcp\classes\mcp;
+namespace APP\plugins\generic\lorenzoOjsMcp\classes\mcp;
 
-use APP\plugins\generic\ojsbrMcp\OjsbrMcpPlugin;
+use APP\plugins\generic\lorenzoOjsMcp\LorenzoOjsMcpPlugin;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
 use Illuminate\Http\Response;
@@ -40,7 +40,7 @@ class McpController extends PKPBaseController
      */
     public static array $requestVars = [];
 
-    public function __construct(protected OjsbrMcpPlugin $plugin, protected bool $siteWide)
+    public function __construct(protected LorenzoOjsMcpPlugin $plugin, protected bool $siteWide)
     {
         $this->_enforceRestrictedSite = false;
     }
@@ -62,9 +62,9 @@ class McpController extends PKPBaseController
 
     public function getGroupRoutes(): void
     {
-        Route::post('', $this->post(...))->name('ojsbrMcp.post');
-        Route::get('', $this->notAllowed(...))->name('ojsbrMcp.get');
-        Route::delete('', $this->notAllowed(...))->name('ojsbrMcp.delete');
+        Route::post('', $this->post(...))->name('lorenzoOjsMcp.post');
+        Route::get('', $this->notAllowed(...))->name('lorenzoOjsMcp.get');
+        Route::delete('', $this->notAllowed(...))->name('lorenzoOjsMcp.delete');
     }
 
     /**
@@ -109,7 +109,7 @@ class McpController extends PKPBaseController
                 $session->getHandler()->destroy($session->getId());
             }
         } catch (\Throwable $e) {
-            error_log('ojsbrMcp: could not discard the session of an agent request: ' . $e->getMessage());
+            error_log('lorenzoOjsMcp: could not discard the session of an agent request: ' . $e->getMessage());
         }
         PKPSessionGuard::disableSession();
     }

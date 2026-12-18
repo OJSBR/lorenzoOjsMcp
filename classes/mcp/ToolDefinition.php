@@ -1,7 +1,7 @@
 <?php
 
 /**
- * @file plugins/generic/ojsbrMcp/classes/mcp/ToolDefinition.php
+ * @file plugins/generic/lorenzoOjsMcp/classes/mcp/ToolDefinition.php
  *
  * Copyright (c) 2026 OJSBR (https://ojsbr.com)
  * Distributed under the GNU GPL v3. For full terms see the file docs/COPYING.
@@ -12,7 +12,7 @@
  *  whether it changes anything, the roles that may ever use it, and the code that runs it.
  */
 
-namespace APP\plugins\generic\ojsbrMcp\classes\mcp;
+namespace APP\plugins\generic\lorenzoOjsMcp\classes\mcp;
 
 use Closure;
 

@@ -1,7 +1,7 @@
 <?php
 
 /**
- * @file plugins/generic/ojsbrMcp/classes/tools/bridges/Bridge.php
+ * @file plugins/generic/lorenzoOjsMcp/classes/tools/bridges/Bridge.php
  *
  * Copyright (c) 2026 OJSBR (https://ojsbr.com)
  * Distributed under the GNU GPL v3. For full terms see the file docs/COPYING.
@@ -13,10 +13,10 @@
  *  The tools exist only in journals where the plugin is installed and on.
  */
 
-namespace APP\plugins\generic\ojsbrMcp\classes\tools\bridges;
+namespace APP\plugins\generic\lorenzoOjsMcp\classes\tools\bridges;
 
-use APP\plugins\generic\ojsbrMcp\classes\mcp\ToolDefinition;
-use APP\plugins\generic\ojsbrMcp\classes\mcp\ToolError;
+use APP\plugins\generic\lorenzoOjsMcp\classes\mcp\ToolDefinition;
+use APP\plugins\generic\lorenzoOjsMcp\classes\mcp\ToolError;
 use PKP\plugins\Plugin;
 use PKP\plugins\PluginRegistry;
 

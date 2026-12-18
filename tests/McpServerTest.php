@@ -1,7 +1,7 @@
 <?php
 
 /**
- * @file plugins/generic/ojsbrMcp/tests/McpServerTest.php
+ * @file plugins/generic/lorenzoOjsMcp/tests/McpServerTest.php
  *
  * Copyright (c) 2026 OJSBR (https://ojsbr.com)
  * Distributed under the GNU GPL v3. For full terms see the file docs/COPYING.
@@ -11,9 +11,9 @@
  * @brief Where the server finds the token of a request.
  */
 
-namespace APP\plugins\generic\ojsbrMcp\tests;
+namespace APP\plugins\generic\lorenzoOjsMcp\tests;
 
-use APP\plugins\generic\ojsbrMcp\classes\mcp\McpServer;
+use APP\plugins\generic\lorenzoOjsMcp\classes\mcp\McpServer;
 use Illuminate\Http\Request;
 use PHPUnit\Framework\Attributes\CoversClass;
 use PKP\tests\PKPTestCase;

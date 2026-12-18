@@ -1,7 +1,7 @@
 <?php
 
 /**
- * @file plugins/generic/ojsbrMcp/classes/tools/JournalTools.php
+ * @file plugins/generic/lorenzoOjsMcp/classes/tools/JournalTools.php
  *
  * Copyright (c) 2026 OJSBR (https://ojsbr.com)
  * Distributed under the GNU GPL v3. For full terms see the file docs/COPYING.
@@ -12,13 +12,13 @@
  *  editor works with (sections, user groups, file types, review settings).
  */
 
-namespace APP\plugins\generic\ojsbrMcp\classes\tools;
+namespace APP\plugins\generic\lorenzoOjsMcp\classes\tools;
 
 use APP\core\Application;
 use APP\facades\Repo;
-use APP\plugins\generic\ojsbrMcp\classes\mcp\McpController;
-use APP\plugins\generic\ojsbrMcp\classes\mcp\ToolContext;
-use APP\plugins\generic\ojsbrMcp\classes\mcp\ToolDefinition;
+use APP\plugins\generic\lorenzoOjsMcp\classes\mcp\McpController;
+use APP\plugins\generic\lorenzoOjsMcp\classes\mcp\ToolContext;
+use APP\plugins\generic\lorenzoOjsMcp\classes\mcp\ToolDefinition;
 use PKP\core\PKPApplication;
 use PKP\db\DAORegistry;
 use PKP\submission\GenreDAO;
