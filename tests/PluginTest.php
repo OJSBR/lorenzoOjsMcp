@@ -1,7 +1,7 @@
 <?php
 
 /**
- * @file plugins/generic/ojsbrMcp/tests/PluginTest.php
+ * @file plugins/generic/lorenzoOjsMcp/tests/PluginTest.php
  *
  * Copyright (c) 2026 OJSBR (https://ojsbr.com)
  * Distributed under the GNU GPL v3. For full terms see the file docs/COPYING.
@@ -12,7 +12,7 @@
  *  whose signature differs from its parent is a fatal error that php -l does not catch.
  */
 
-namespace APP\plugins\generic\ojsbrMcp\tests;
+namespace APP\plugins\generic\lorenzoOjsMcp\tests;
 
 use PHPUnit\Framework\Attributes\CoversNothing;
 use PKP\tests\PKPTestCase;
@@ -26,11 +26,11 @@ class PluginTest extends PKPTestCase
     protected function classes(): array
     {
         return [
-            \APP\plugins\generic\ojsbrMcp\OjsbrMcpPlugin::class,
-            \APP\plugins\generic\ojsbrMcp\classes\mcp\McpController::class,
-            \APP\plugins\generic\ojsbrMcp\classes\pages\McpAccessHandler::class,
-            \APP\plugins\generic\ojsbrMcp\classes\migration\SchemaMigration::class,
-            \APP\plugins\generic\ojsbrMcp\classes\tools\StageMailer::class,
+            \APP\plugins\generic\lorenzoOjsMcp\LorenzoOjsMcpPlugin::class,
+            \APP\plugins\generic\lorenzoOjsMcp\classes\mcp\McpController::class,
+            \APP\plugins\generic\lorenzoOjsMcp\classes\pages\McpAccessHandler::class,
+            \APP\plugins\generic\lorenzoOjsMcp\classes\migration\SchemaMigration::class,
+            \APP\plugins\generic\lorenzoOjsMcp\classes\tools\StageMailer::class,
         ];
     }
 
@@ -40,7 +40,7 @@ class PluginTest extends PKPTestCase
             $this->assertTrue(class_exists($class), "{$class} does not load.");
         }
         foreach (glob(dirname(__DIR__) . '/classes/*/*.php') as $file) {
-            $class = 'APP\\plugins\\generic\\ojsbrMcp\\classes\\' . basename(dirname($file)) . '\\' . basename($file, '.php');
+            $class = 'APP\\plugins\\generic\\lorenzoOjsMcp\\classes\\' . basename(dirname($file)) . '\\' . basename($file, '.php');
             $this->assertTrue(class_exists($class) || interface_exists($class), "{$class} does not load.");
         }
     }
@@ -68,7 +68,7 @@ class PluginTest extends PKPTestCase
 
     public function testMinimumOjsVersion(): void
     {
-        $plugin = \APP\plugins\generic\ojsbrMcp\OjsbrMcpPlugin::class;
+        $plugin = \APP\plugins\generic\lorenzoOjsMcp\LorenzoOjsMcpPlugin::class;
         $this->assertFalse($plugin::supportsOjsVersion('3.5.0.5'));
         $this->assertFalse($plugin::supportsOjsVersion('3.4.0.9'));
         $this->assertTrue($plugin::supportsOjsVersion($plugin::MIN_OJS_VERSION));

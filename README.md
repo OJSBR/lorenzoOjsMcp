@@ -1,13 +1,15 @@
-# OJSBR MCP — OJS plugin
+# Lorenzo OJS MCP — OJS plugin
 
 [![OJS](https://img.shields.io/badge/OJS-3.5-brightgreen)](https://pkp.sfu.ca/ojs/)
-[![Version](https://img.shields.io/badge/version-5.2.0.0-blue)](version.xml)
+[![Version](https://img.shields.io/badge/version-5.3.0.0-blue)](version.xml)
 [![License](https://img.shields.io/badge/license-GPL--3.0-lightgrey)](LICENSE)
 [![MCP](https://img.shields.io/badge/MCP-2025--11--25-purple)](https://modelcontextprotocol.io)
 
-**⬇️ Install package:** [OJS 3.5](https://github.com/OJSBR/ojsbrMcp/releases/download/5.2.0.0/ojsbrMcp-5.2.0.0.tar.gz) — or browse all [Releases](../../releases).
+**⬇️ Install package:** [OJS 3.5](https://github.com/OJSBR/lorenzoOjsMcp/releases/download/5.3.0.0/lorenzoOjsMcp-5.3.0.0.tar.gz) — or browse all [Releases](../../releases).
 
 A generic plugin for **Open Journal Systems (OJS) 3.5** that puts a **[Model Context Protocol](https://modelcontextprotocol.io) (MCP) server inside OJS**, so AI agents — **Codex, Claude Code, Cursor, VS Code, Gemini CLI, Claude Desktop** and any other MCP client — can do the work of a journal editor and manager through 108 tools, including the other OJSBR plugins installed in the journal: read the editorial dashboard, open submissions, take decisions, invite reviewers, talk to authors, edit metadata, publish, deposit DOIs, manage people, journal settings and payments.
+
+> **Formerly `ojsbrMcp`.** Since 5.3.0.0 the plugin is called **Lorenzo OJS MCP** (folder `lorenzoOjsMcp`). Upgrading from `ojsbrMcp`: install Lorenzo OJS MCP as a new plugin. On install it takes over the old tables (every credential and the whole audit log) and settings, is enabled in the same journals and turns `ojsbrMcp` off; then delete `plugins/generic/ojsbrMcp`. The endpoint (`/api/v1/mcp`) and the agents' tokens do not change. The old page (`ojsbrMcp`) redirects to the new one, and the hook `OjsbrMcp::tools` still works next to `LorenzoOjsMcp::tools`. If the endpoint answers 404 right after the upgrade, clear the data cache (*Administration › Clear Data Caches*).
 
 - **One credential per agent**, as many as needed ("Codex – production", "Cloud – staging"…), each with **its own journals and its own tools**.
 - A credential **acts as the OJS account of the person who created it** and can only **narrow** what that account may do. The account's roles, assignments and state are read again **at every call**.
@@ -59,7 +61,7 @@ The first number of the version names the OJS line (5 = OJS 3.5). OMP and OPS ar
 ![Credentials of a journal: name, status, account, journals, tools, token hint, dates, revoke](docs/credentials-pt_BR.jpg)
 <sub>Test data on the OJSBR development installation (Portuguese interface).</sub>
 
-**Settings › MCP (AI agents)** (also *Credentials and audit* in the plugin's row of the plugins list).
+**Settings › Lorenzo OJS MCP** (also *Credentials and audit* in the plugin's row of the plugins list).
 
 | Who | Sees | Can |
 |-----|------|-----|
@@ -144,7 +146,7 @@ The first number of the version names the OJS line (5 = OJS 3.5). OMP and OPS ar
 | plugins | `update_plugin_settings` | ✎ | Change settings of a plugin for the journal: keys the plugin already uses (same type) or keys its bridge documents. Secrets cannot be set through MCP. |
 | plugins | `set_active_theme` | ✎⚠ | Change the theme of the journal (a theme plugin from list_plugins category themes). |
 
-Output fields are documented in each tool's description and are stable English names (`submissionId`, `stage` as a word, multilingual fields as `{locale: value}` maps). Other plugins can add or remove tools through the hook `OjsbrMcp::tools`.
+Output fields are documented in each tool's description and are stable English names (`submissionId`, `stage` as a word, multilingual fields as `{locale: value}` maps). Other plugins can add or remove tools through the hook `LorenzoOjsMcp::tools`.
 
 ### Confirmation of changes
 
@@ -220,7 +222,7 @@ The MCP server also uses the other OJSBR plugins installed in the journal:
 
 ![Audit log with filters](docs/audit-pt_BR.jpg)
 
-**Settings › MCP (AI agents) › Audit log** — filters by credential, result, tool and period.
+**Settings › Lorenzo OJS MCP › Audit log** — filters by credential, result, tool and period.
 
 Every tool call (`success`, `preview`, `denied`, `invalid`, `error`, `limited`), every refused authentication (`unauthenticated`: missing/invalid/revoked/expired token, disabled account) and every credential change (created, revoked, journal removed) is written with: date and time, credential, bound account, acting manager (credential changes), journal, tool, submission, result, error code, IP, user agent, duration and **identifiers and options only** (`journal`, `submissionId`, `decision`, `reviewAssignmentId`, `confirm`…). **Tokens, titles, abstracts, messages, email bodies and file contents are never recorded**; anything shaped like a token is redacted. Entries have no foreign keys and outlive revoked credentials, users and journals. Managers see their journal's entries; administrators see all.
 
@@ -230,10 +232,10 @@ There is a rate limit per credential (default **120 tool calls per minute**; sit
 
 Requires **OJS 3.5.0.6 or newer** (see [Compatibility](#compatibility--branches)).
 
-1. Download `ojsbrMcp-<version>.tar.gz` from the [Releases](../../releases) (or from GHCR, see below).
-2. In OJS: **Settings › Website › Plugins › Upload a New Plugin**, send the `.tar.gz` (or extract it into `plugins/generic/` so you get `plugins/generic/ojsbrMcp/version.xml`, then run `php lib/pkp/tools/installPluginVersion.php plugins/generic/ojsbrMcp/version.xml`).
-3. Enable **OJSBR MCP (AI agents)** in each journal that will use it. The tables are created on install or on the first enabling.
-4. Open **Settings › MCP (AI agents)**, create a credential, copy the token.
+1. Download `lorenzoOjsMcp-<version>.tar.gz` from the [Releases](../../releases) (or from GHCR, see below).
+2. In OJS: **Settings › Website › Plugins › Upload a New Plugin**, send the `.tar.gz` (or extract it into `plugins/generic/` so you get `plugins/generic/lorenzoOjsMcp/version.xml`, then run `php lib/pkp/tools/installPluginVersion.php plugins/generic/lorenzoOjsMcp/version.xml`).
+3. Enable **Lorenzo OJS MCP (AI agents)** in each journal that will use it. The tables are created on install or on the first enabling.
+4. Open **Settings › Lorenzo OJS MCP**, create a credential, copy the token.
 5. *(Recommended)* Turn on text extraction for PDF and Word files, as shown below.
 
 ### Text extraction from PDF and Word (recommended)
@@ -264,7 +266,7 @@ The site endpoint works as soon as one journal has the plugin enabled (the plugi
 Packages are also published to GitHub Packages on every push to `stable-3_5_0`:
 
 ```bash
-oras pull ghcr.io/ojsbr/ojsbrmcp:3.5.latest
+oras pull ghcr.io/ojsbr/lorenzoojsmcp:3.5.latest
 ```
 
 ## Connect a client
@@ -342,14 +344,14 @@ Manager tools (invite to roles, add/remove roles, disable and edit accounts, jou
 ## Development and tests
 
 ```bash
-docker compose -f tools/dev/docker-compose.yml -p ojsbrmcp up -d   # clean OJS 3.5.0.6 + MariaDB, plugin mounted
+docker compose -f tools/dev/docker-compose.yml -p lorenzoojsmcp up -d   # clean OJS 3.5.0.6 + MariaDB, plugin mounted
 tools/dev/install.sh                                              # web installer (admin / admin123)
-tools/dev/ojs.sh php lib/pkp/tools/installPluginVersion.php plugins/generic/ojsbrMcp/version.xml
-tools/dev/ojs.sh php plugins/generic/ojsbrMcp/tools/dev/seed.php  # journals A and B, people, submissions (passwords: Senha1234!)
-read ID TOKEN <<< "$(tools/dev/ojs.sh php plugins/generic/ojsbrMcp/tools/dev/admin.php credential gestor Codex jornala,jornalb all)"
+tools/dev/ojs.sh php lib/pkp/tools/installPluginVersion.php plugins/generic/lorenzoOjsMcp/version.xml
+tools/dev/ojs.sh php plugins/generic/lorenzoOjsMcp/tools/dev/seed.php  # journals A and B, people, submissions (passwords: Senha1234!)
+read ID TOKEN <<< "$(tools/dev/ojs.sh php plugins/generic/lorenzoOjsMcp/tools/dev/admin.php credential gestor Codex jornala,jornalb all)"
 python3 tools/dev/workflow_test.py "$TOKEN" 2                     # editorial workflow end to end
 python3 tools/dev/acceptance_test.py                              # criteria 2–5
-read ID TOKEN2 <<< "$(tools/dev/ojs.sh php plugins/generic/ojsbrMcp/tools/dev/admin.php credential gestor Manager jornala all noconfirm)"
+read ID TOKEN2 <<< "$(tools/dev/ojs.sh php plugins/generic/lorenzoOjsMcp/tools/dev/admin.php credential gestor Manager jornala all noconfirm)"
 python3 tools/dev/manager_test.py "$TOKEN2" 2                      # people, settings, payments, DOIs, SSE progress
 ```
 
@@ -359,7 +361,7 @@ PHPUnit tests (`tests/`: class loading against pkp-lib, locales, tokens, audit s
 
 1. [`tests/ci/setup.php`](tests/ci/setup.php) `install`: registers the plugin version, creates the tables, adds a second journal (nobody has a role in it) and enables the plugin in every journal;
 2. the PHPUnit tests above;
-3. [`tests/ci/mcp_test.py`](tests/ci/mcp_test.py) against the running OJS, over HTTP: authentication (no token, unknown token, `X-MCP-Token`), `initialize`/notifications/`ping`, `tools/list` per credential (narrow, read-only, full; tools of OJSBR plugins not installed hidden), reading tools on the dataset submissions, authorization (tool and journal outside the credential, journal where the account has no role, submission of another journal), preview then `confirm=true` write through the OJS validation, SSE with progress, a role removed and given back between calls, revocation, and the audit log (calls, previews and refusals recorded; no token, no content). It runs as a manager of the dataset journal who is not a site administrator. Locally: `OJS_BASE=http://localhost:8090/index.php OJS_PHP="docker exec -w /var/www/html ojsbrmcp-ojs-1 php" python3 tests/ci/mcp_test.py`.
+3. [`tests/ci/mcp_test.py`](tests/ci/mcp_test.py) against the running OJS, over HTTP: authentication (no token, unknown token, `X-MCP-Token`), `initialize`/notifications/`ping`, `tools/list` per credential (narrow, read-only, full; tools of OJSBR plugins not installed hidden), reading tools on the dataset submissions, authorization (tool and journal outside the credential, journal where the account has no role, submission of another journal), preview then `confirm=true` write through the OJS validation, SSE with progress, a role removed and given back between calls, revocation, and the audit log (calls, previews and refusals recorded; no token, no content). It runs as a manager of the dataset journal who is not a site administrator. Locally: `OJS_BASE=http://localhost:8090/index.php OJS_PHP="docker exec -w /var/www/html lorenzoojsmcp-ojs-1 php" python3 tests/ci/mcp_test.py`.
 
 ## Limitations
 
@@ -385,13 +387,15 @@ Publishing, declining and sending emails already exist as tools and always go th
 
 ## Resumo em português
 
+**Antes chamado `ojsbrMcp`.** Desde a 5.3.0.0 o plugin se chama **Lorenzo OJS MCP** (pasta `lorenzoOjsMcp`). Ao instalá-lo num OJS que tinha o `ojsbrMcp`, ele herda as tabelas (credenciais e auditoria) e as configurações, fica ativo nas mesmas revistas e desativa o antigo; depois é só apagar `plugins/generic/ojsbrMcp`. O endpoint e os tokens dos agentes não mudam. Se o endpoint responder 404 logo depois, limpe o cache de dados (*Administração › Limpar cache de dados*).
+
 Plugin genérico para **OJS 3.5** que oferece um **servidor MCP dentro do OJS**: agentes de IA (Codex, Claude Code, Cursor, VS Code, Gemini CLI, Claude Desktop) fazem o trabalho do editor e do gestor por 108 ferramentas, incluindo os outros plugins OJSBR instalados na revista — painel editorial, submissões, decisões, avaliadores, discussões, metadados, arquivos, edições, publicação, DOIs (atribuição e depósito), usuários (convites, papéis, contas), configurações e seções da revista, pagamentos e taxa de publicação. Respostas em SSE com progresso para clientes que aceitam `text/event-stream`.
 
 - **Uma credencial por agente**, quantas forem necessárias, cada uma com **suas revistas e suas ferramentas**; age como a **conta de quem a criou** e só **restringe** o que essa conta pode fazer — papéis, designações e situação da conta são relidos **a cada chamada** (perder o acesso, o papel ou ter a conta desativada vale já na chamada seguinte).
 - **Token** (256 bits) mostrado **uma única vez**; só o hash SHA-256 fica no banco; **revogação imediata**, só da credencial revogada.
 - **Auditoria** de toda chamada (inclusive negadas e com falha), de toda autenticação recusada e de toda alteração de credencial, **sem tokens e sem conteúdo editorial**; gestores veem a da sua revista.
 - Ferramentas que alteram o OJS devolvem primeiro uma **prévia** e só aplicam com `confirm=true`, depois que a pessoa aprova.
-- Tela em **Configurações › MCP (agentes de IA)**: credenciais, nova credencial, auditoria, como conectar cada cliente e configurações. Traduções: inglês, português (Brasil) e espanhol.
+- Tela em **Configurações › Lorenzo OJS MCP**: credenciais, nova credencial, auditoria, como conectar cada cliente e configurações. Traduções: inglês, português (Brasil) e espanhol.
 
 **Versão mínima: OJS 3.5.0.6.** Em OJS 3.5 mais antigo o plugin instala e a tela abre, mas mostra um aviso, não deixa criar credenciais e toda ferramenta chamada pelo agente responde com um erro (`ojs_unsupported`) que explica o motivo, até o OJS ser atualizado.
 

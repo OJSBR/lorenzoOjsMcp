@@ -1,7 +1,7 @@
 <?php
 
 /**
- * @file plugins/generic/ojsbrMcp/classes/tools/bridges/SubmissionTitles.php
+ * @file plugins/generic/lorenzoOjsMcp/classes/tools/bridges/SubmissionTitles.php
  *
  * Copyright (c) 2026 OJSBR (https://ojsbr.com)
  * Distributed under the GNU GPL v3. For full terms see the file docs/COPYING.
@@ -11,10 +11,10 @@
  * @brief The title of a submission, for bridge outputs.
  */
 
-namespace APP\plugins\generic\ojsbrMcp\classes\tools\bridges;
+namespace APP\plugins\generic\lorenzoOjsMcp\classes\tools\bridges;
 
 use APP\facades\Repo;
-use APP\plugins\generic\ojsbrMcp\classes\tools\Formatter;
+use APP\plugins\generic\lorenzoOjsMcp\classes\tools\Formatter;
 
 trait SubmissionTitles
 {

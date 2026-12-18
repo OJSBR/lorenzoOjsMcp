@@ -1,7 +1,7 @@
 <?php
 
 /**
- * @file plugins/generic/ojsbrMcp/classes/tools/bridges/RecommendationList.php
+ * @file plugins/generic/lorenzoOjsMcp/classes/tools/bridges/RecommendationList.php
  *
  * Copyright (c) 2026 OJSBR (https://ojsbr.com)
  * Distributed under the GNU GPL v3. For full terms see the file docs/COPYING.
@@ -11,12 +11,12 @@
  * @brief Shared code of the recommendByAuthor and recommendBySimilarity bridges.
  */
 
-namespace APP\plugins\generic\ojsbrMcp\classes\tools\bridges;
+namespace APP\plugins\generic\lorenzoOjsMcp\classes\tools\bridges;
 
 use APP\facades\Repo;
-use APP\plugins\generic\ojsbrMcp\classes\mcp\ToolContext;
-use APP\plugins\generic\ojsbrMcp\classes\mcp\ToolError;
-use APP\plugins\generic\ojsbrMcp\classes\tools\Formatter;
+use APP\plugins\generic\lorenzoOjsMcp\classes\mcp\ToolContext;
+use APP\plugins\generic\lorenzoOjsMcp\classes\mcp\ToolError;
+use APP\plugins\generic\lorenzoOjsMcp\classes\tools\Formatter;
 
 trait RecommendationList
 {

@@ -1,7 +1,7 @@
 <?php
 
 /**
- * @file plugins/generic/ojsbrMcp/classes/security/CredentialRepository.php
+ * @file plugins/generic/lorenzoOjsMcp/classes/security/CredentialRepository.php
  *
  * Copyright (c) 2026 OJSBR (https://ojsbr.com)
  * Distributed under the GNU GPL v3. For full terms see the file docs/COPYING.
@@ -13,9 +13,9 @@
  *  slow hash: there is nothing to guess).
  */
 
-namespace APP\plugins\generic\ojsbrMcp\classes\security;
+namespace APP\plugins\generic\lorenzoOjsMcp\classes\security;
 
-use APP\plugins\generic\ojsbrMcp\classes\migration\SchemaMigration;
+use APP\plugins\generic\lorenzoOjsMcp\classes\migration\SchemaMigration;
 use Illuminate\Support\Facades\DB;
 use PKP\core\Core;
 

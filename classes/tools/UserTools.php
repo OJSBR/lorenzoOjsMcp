@@ -1,7 +1,7 @@
 <?php
 
 /**
- * @file plugins/generic/ojsbrMcp/classes/tools/UserTools.php
+ * @file plugins/generic/lorenzoOjsMcp/classes/tools/UserTools.php
  *
  * Copyright (c) 2026 OJSBR (https://ojsbr.com)
  * Distributed under the GNU GPL v3. For full terms see the file docs/COPYING.
@@ -12,11 +12,11 @@
  *  Only users with a role in the journal of the call are returned.
  */
 
-namespace APP\plugins\generic\ojsbrMcp\classes\tools;
+namespace APP\plugins\generic\lorenzoOjsMcp\classes\tools;
 
 use APP\facades\Repo;
-use APP\plugins\generic\ojsbrMcp\classes\mcp\ToolContext;
-use APP\plugins\generic\ojsbrMcp\classes\mcp\ToolDefinition;
+use APP\plugins\generic\lorenzoOjsMcp\classes\mcp\ToolContext;
+use APP\plugins\generic\lorenzoOjsMcp\classes\mcp\ToolDefinition;
 use PKP\userGroup\UserGroup;
 
 class UserTools

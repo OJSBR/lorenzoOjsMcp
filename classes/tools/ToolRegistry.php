@@ -1,7 +1,7 @@
 <?php
 
 /**
- * @file plugins/generic/ojsbrMcp/classes/tools/ToolRegistry.php
+ * @file plugins/generic/lorenzoOjsMcp/classes/tools/ToolRegistry.php
  *
  * Copyright (c) 2026 OJSBR (https://ojsbr.com)
  * Distributed under the GNU GPL v3. For full terms see the file docs/COPYING.
@@ -12,9 +12,9 @@
  *  one; the categories only group them on the credential form.
  */
 
-namespace APP\plugins\generic\ojsbrMcp\classes\tools;
+namespace APP\plugins\generic\lorenzoOjsMcp\classes\tools;
 
-use APP\plugins\generic\ojsbrMcp\classes\mcp\ToolDefinition;
+use APP\plugins\generic\lorenzoOjsMcp\classes\mcp\ToolDefinition;
 use PKP\plugins\Hook;
 use PKP\security\Role;
 
@@ -58,6 +58,8 @@ class ToolRegistry
                 bridges\BridgeRegistry::definitions(),
             );
             // Other plugins may add tools (ToolDefinition objects) or remove some.
+            Hook::call('LorenzoOjsMcp::tools', [&$tools]);
+            // The hook of the plugin's former name (ojsbrMcp), for plugins written before the rename.
             Hook::call('OjsbrMcp::tools', [&$tools]);
             self::$tools = [];
             foreach ($tools as $tool) {

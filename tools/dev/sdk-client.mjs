@@ -8,7 +8,7 @@ const url = new URL(process.env.OJS_MCP_URL ?? 'http://localhost:8090/index.php/
 const transport = new StreamableHTTPClientTransport(url, {
   requestInit: { headers: { Authorization: `Bearer ${process.env.OJS_MCP_TOKEN}` } },
 });
-const client = new Client({ name: 'ojsbr-mcp-sdk-test', version: '1.0.0' });
+const client = new Client({ name: 'lorenzo-ojs-mcp-sdk-test', version: '1.0.0' });
 await client.connect(transport);
 console.log('server:', client.getServerVersion());
 const { tools } = await client.listTools();

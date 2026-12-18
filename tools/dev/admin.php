@@ -2,22 +2,22 @@
 
 /**
  * Test helpers for the dev OJS (not shipped):
- *   php plugins/generic/ojsbrMcp/tools/dev/admin.php credential <username> <name> <journalPaths,> <tools,|all|read> [noconfirm]
- *   php plugins/generic/ojsbrMcp/tools/dev/admin.php revoke <credentialId>
- *   php plugins/generic/ojsbrMcp/tools/dev/admin.php disable|enable <username>
- *   php plugins/generic/ojsbrMcp/tools/dev/admin.php remove-role|add-role <username> <journalPath> <roleId>
+ *   php plugins/generic/lorenzoOjsMcp/tools/dev/admin.php credential <username> <name> <journalPaths,> <tools,|all|read> [noconfirm]
+ *   php plugins/generic/lorenzoOjsMcp/tools/dev/admin.php revoke <credentialId>
+ *   php plugins/generic/lorenzoOjsMcp/tools/dev/admin.php disable|enable <username>
+ *   php plugins/generic/lorenzoOjsMcp/tools/dev/admin.php remove-role|add-role <username> <journalPath> <roleId>
  */
 
 require '/var/www/html/tools/bootstrap.php';
 
 use APP\core\Application;
 use APP\facades\Repo;
-use APP\plugins\generic\ojsbrMcp\classes\security\CredentialRepository;
-use APP\plugins\generic\ojsbrMcp\classes\tools\ToolRegistry;
+use APP\plugins\generic\lorenzoOjsMcp\classes\security\CredentialRepository;
+use APP\plugins\generic\lorenzoOjsMcp\classes\tools\ToolRegistry;
 use PKP\userGroup\relationships\UserUserGroup;
 use PKP\userGroup\UserGroup;
 
-class OjsbrMcpAdminTool extends \PKP\cliTool\CommandLineTool
+class LorenzoOjsMcpAdminTool extends \PKP\cliTool\CommandLineTool
 {
     public function execute()
     {
@@ -61,4 +61,4 @@ class OjsbrMcpAdminTool extends \PKP\cliTool\CommandLineTool
     }
 }
 
-(new OjsbrMcpAdminTool($argv ?? []))->execute();
+(new LorenzoOjsMcpAdminTool($argv ?? []))->execute();

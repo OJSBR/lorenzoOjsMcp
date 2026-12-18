@@ -1,7 +1,7 @@
 <?php
 
 /**
- * @file plugins/generic/ojsbrMcp/classes/pages/McpAccessHandler.php
+ * @file plugins/generic/lorenzoOjsMcp/classes/pages/McpAccessHandler.php
  *
  * Copyright (c) 2026 OJSBR (https://ojsbr.com)
  * Distributed under the GNU GPL v3. For full terms see the file docs/COPYING.
@@ -19,18 +19,18 @@
  *  editorial role.
  */
 
-namespace APP\plugins\generic\ojsbrMcp\classes\pages;
+namespace APP\plugins\generic\lorenzoOjsMcp\classes\pages;
 
 use APP\core\Application;
 use APP\handler\Handler;
-use APP\plugins\generic\ojsbrMcp\classes\mcp\McpController;
-use APP\plugins\generic\ojsbrMcp\classes\security\AgentSession;
-use APP\plugins\generic\ojsbrMcp\classes\security\AuditLog;
-use APP\plugins\generic\ojsbrMcp\classes\security\Credential;
-use APP\plugins\generic\ojsbrMcp\classes\security\CredentialRepository;
-use APP\plugins\generic\ojsbrMcp\classes\tools\Roles;
-use APP\plugins\generic\ojsbrMcp\classes\tools\ToolRegistry;
-use APP\plugins\generic\ojsbrMcp\OjsbrMcpPlugin;
+use APP\plugins\generic\lorenzoOjsMcp\classes\mcp\McpController;
+use APP\plugins\generic\lorenzoOjsMcp\classes\security\AgentSession;
+use APP\plugins\generic\lorenzoOjsMcp\classes\security\AuditLog;
+use APP\plugins\generic\lorenzoOjsMcp\classes\security\Credential;
+use APP\plugins\generic\lorenzoOjsMcp\classes\security\CredentialRepository;
+use APP\plugins\generic\lorenzoOjsMcp\classes\tools\Roles;
+use APP\plugins\generic\lorenzoOjsMcp\classes\tools\ToolRegistry;
+use APP\plugins\generic\lorenzoOjsMcp\LorenzoOjsMcpPlugin;
 use APP\template\TemplateManager;
 use APP\facades\Repo;
 use PKP\context\Context;
@@ -50,7 +50,7 @@ class McpAccessHandler extends Handler
     protected CredentialRepository $credentials;
     protected AuditLog $audit;
 
-    public function __construct(protected OjsbrMcpPlugin $plugin)
+    public function __construct(protected LorenzoOjsMcpPlugin $plugin)
     {
         parent::__construct();
         $this->credentials = new CredentialRepository();
@@ -76,7 +76,7 @@ class McpAccessHandler extends Handler
     }
 
     /** Managers and administrators always; section editors and assistants when the journal allows. */
-    public static function canOpen(OjsbrMcpPlugin $plugin, User $user, int $contextId): bool
+    public static function canOpen(LorenzoOjsMcpPlugin $plugin, User $user, int $contextId): bool
     {
         $roles = AgentSession::userRolesIn($user->getId(), $contextId);
         if ($user->hasRole([Role::ROLE_ID_SITE_ADMIN], PKPApplication::SITE_CONTEXT_ID) || in_array(Role::ROLE_ID_MANAGER, $roles, true)) {
@@ -148,10 +148,10 @@ class McpAccessHandler extends Handler
     /** Why credentials cannot be created on this OJS (older than the certified one), or null. */
     public static function unsupportedMessage(): ?string
     {
-        if (OjsbrMcpPlugin::ojsSupported()) {
+        if (LorenzoOjsMcpPlugin::ojsSupported()) {
             return null;
         }
-        return __('plugins.generic.ojsbrMcp.ojsUnsupported', ['current' => OjsbrMcpPlugin::ojsVersion(), 'required' => OjsbrMcpPlugin::MIN_OJS_VERSION]);
+        return __('plugins.generic.lorenzoOjsMcp.ojsUnsupported', ['current' => LorenzoOjsMcpPlugin::ojsVersion(), 'required' => LorenzoOjsMcpPlugin::MIN_OJS_VERSION]);
     }
 
     /** A translation, or the given text for tools added by other plugins (no locale key). */
@@ -248,18 +248,18 @@ class McpAccessHandler extends Handler
         foreach (ToolRegistry::byCategory() as $category => $tools) {
             $toolGroups[$category] = array_map(fn ($t) => [
                 'name' => $t->name,
-                'title' => self::text("plugins.generic.ojsbrMcp.tool.{$t->name}", $t->title),
-                'description' => self::text("plugins.generic.ojsbrMcp.tool.{$t->name}.description", $t->description),
+                'title' => self::text("plugins.generic.lorenzoOjsMcp.tool.{$t->name}", $t->title),
+                'description' => self::text("plugins.generic.lorenzoOjsMcp.tool.{$t->name}.description", $t->description),
                 'write' => $t->write,
                 'destructive' => $t->destructive,
                 'plugin' => $t->plugin,
-                'pluginActive' => $t->plugin === null || \APP\plugins\generic\ojsbrMcp\classes\tools\bridges\BridgeRegistry::pluginEnabled($t->plugin, $context->getId()),
+                'pluginActive' => $t->plugin === null || \APP\plugins\generic\lorenzoOjsMcp\classes\tools\bridges\BridgeRegistry::pluginEnabled($t->plugin, $context->getId()),
             ], $tools);
         }
 
         $dispatcher = $request->getDispatcher();
         $templateMgr->assign($extra + [
-            'pageTitle' => __('plugins.generic.ojsbrMcp.pageTitle'),
+            'pageTitle' => __('plugins.generic.lorenzoOjsMcp.pageTitle'),
             'tab' => $extra['tab'] ?? ((string) $request->getUserVar('tab') ?: 'credentials'),
             'rows' => $rows,
             'auditRows' => $auditRows,
@@ -290,8 +290,8 @@ class McpAccessHandler extends Handler
 
         $assetsUrl = $request->getBaseUrl() . '/' . $this->plugin->getPluginPath();
         $version = fn (string $file) => is_file($path = $this->plugin->getPluginPath() . '/' . $file) ? (string) filemtime($path) : '';
-        $templateMgr->addStyleSheet('ojsbrMcp', $assetsUrl . '/css/ojsbrMcp.css?v=' . $version('css/ojsbrMcp.css'), ['contexts' => 'backend']);
-        $templateMgr->addJavaScript('ojsbrMcp', $assetsUrl . '/js/ojsbrMcp.js?v=' . $version('js/ojsbrMcp.js'), ['contexts' => 'backend', 'priority' => TemplateManager::STYLE_SEQUENCE_LAST]);
+        $templateMgr->addStyleSheet('lorenzoOjsMcp', $assetsUrl . '/css/lorenzoOjsMcp.css?v=' . $version('css/lorenzoOjsMcp.css'), ['contexts' => 'backend']);
+        $templateMgr->addJavaScript('lorenzoOjsMcp', $assetsUrl . '/js/lorenzoOjsMcp.js?v=' . $version('js/lorenzoOjsMcp.js'), ['contexts' => 'backend', 'priority' => TemplateManager::STYLE_SEQUENCE_LAST]);
         $templateMgr->display($this->plugin->getTemplateResource('manage.tpl'));
     }
 
@@ -319,16 +319,16 @@ class McpAccessHandler extends Handler
 
         $errors = [];
         if ($name === '') {
-            $errors[] = __('plugins.generic.ojsbrMcp.error.name');
+            $errors[] = __('plugins.generic.lorenzoOjsMcp.error.name');
         }
         if (!$contextIds) {
-            $errors[] = __('plugins.generic.ojsbrMcp.error.journals');
+            $errors[] = __('plugins.generic.lorenzoOjsMcp.error.journals');
         }
         if (!$tools) {
-            $errors[] = __('plugins.generic.ojsbrMcp.error.tools');
+            $errors[] = __('plugins.generic.lorenzoOjsMcp.error.tools');
         }
         if ($expires !== '' && (!preg_match('/^\d{4}-\d{2}-\d{2}$/', $expires) || strtotime($expires) <= time())) {
-            $errors[] = __('plugins.generic.ojsbrMcp.error.expires');
+            $errors[] = __('plugins.generic.lorenzoOjsMcp.error.expires');
         }
         if ($errors) {
             return $this->index($args, $request, ['tab' => 'create', 'error' => implode(' ', $errors), 'form' => compact('name', 'contextIds', 'tools', 'expires', 'confirmWrites')]);
@@ -377,16 +377,16 @@ class McpAccessHandler extends Handler
         $context = $request->getContext();
         $credential = $this->credentials->get((int) $request->getUserVar('credentialId'));
         if (!$credential || !$this->permissions($credential, $user, $context->getId())[$action]) {
-            return $this->index($args, $request, ['error' => __('plugins.generic.ojsbrMcp.error.notAllowed')]);
+            return $this->index($args, $request, ['error' => __('plugins.generic.lorenzoOjsMcp.error.notAllowed')]);
         }
         if ($action === 'revoke') {
             $done = $this->credentials->revoke($credential->id, $user->getId());
             $event = AuditLog::EVENT_REVOKE;
-            $message = __('plugins.generic.ojsbrMcp.revoked', ['name' => $credential->name]);
+            $message = __('plugins.generic.lorenzoOjsMcp.revoked', ['name' => $credential->name]);
         } else {
             $done = $this->credentials->removeContext($credential->id, $context->getId());
             $event = AuditLog::EVENT_JOURNAL_REMOVED;
-            $message = __('plugins.generic.ojsbrMcp.journalRemoved', ['name' => $credential->name]);
+            $message = __('plugins.generic.lorenzoOjsMcp.journalRemoved', ['name' => $credential->name]);
         }
         if ($done) {
             $this->audit->log([
@@ -418,13 +418,13 @@ class McpAccessHandler extends Handler
         $user = $request->getUser();
         $context = $request->getContext();
         if (!$this->isSiteAdmin($user) && !$this->isManager($user, $context->getId())) {
-            return $this->index($args, $request, ['tab' => 'settings', 'error' => __('plugins.generic.ojsbrMcp.error.notAllowed')]);
+            return $this->index($args, $request, ['tab' => 'settings', 'error' => __('plugins.generic.lorenzoOjsMcp.error.notAllowed')]);
         }
         $this->plugin->updateSetting($context->getId(), 'allowEditors', (bool) $request->getUserVar('allowEditors'), 'bool');
         if ($this->isSiteAdmin($user)) {
             $this->plugin->updateSetting(Application::SITE_CONTEXT_ID, 'rateLimit', max(0, (int) $request->getUserVar('rateLimit')), 'int');
             $this->plugin->updateSetting(Application::SITE_CONTEXT_ID, 'maxFileMb', min(512, max(1, (int) $request->getUserVar('maxFileMb'))), 'int');
         }
-        return $this->index($args, $request, ['tab' => 'settings', 'notice' => __('plugins.generic.ojsbrMcp.settingsSaved')]);
+        return $this->index($args, $request, ['tab' => 'settings', 'notice' => __('plugins.generic.lorenzoOjsMcp.settingsSaved')]);
     }
 }

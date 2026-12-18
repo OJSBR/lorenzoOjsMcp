@@ -1,7 +1,7 @@
 <?php
 
 /**
- * @file plugins/generic/ojsbrMcp/classes/tools/bridges/ViewcounterBridge.php
+ * @file plugins/generic/lorenzoOjsMcp/classes/tools/bridges/ViewcounterBridge.php
  *
  * Copyright (c) 2026 OJSBR (https://ojsbr.com)
  * Distributed under the GNU GPL v3. For full terms see the file docs/COPYING.
@@ -11,12 +11,12 @@
  * @brief viewcounter: views and downloads of articles, as the plugin shows them to readers.
  */
 
-namespace APP\plugins\generic\ojsbrMcp\classes\tools\bridges;
+namespace APP\plugins\generic\lorenzoOjsMcp\classes\tools\bridges;
 
 use APP\facades\Repo;
-use APP\plugins\generic\ojsbrMcp\classes\mcp\ToolContext;
-use APP\plugins\generic\ojsbrMcp\classes\mcp\ToolDefinition;
-use APP\plugins\generic\ojsbrMcp\classes\tools\ToolRegistry;
+use APP\plugins\generic\lorenzoOjsMcp\classes\mcp\ToolContext;
+use APP\plugins\generic\lorenzoOjsMcp\classes\mcp\ToolDefinition;
+use APP\plugins\generic\lorenzoOjsMcp\classes\tools\ToolRegistry;
 
 class ViewcounterBridge extends Bridge
 {

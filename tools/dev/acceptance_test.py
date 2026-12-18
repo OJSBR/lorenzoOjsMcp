@@ -8,7 +8,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 fails = 0
 
 def admin(*args):
-    out = subprocess.run([os.path.join(HERE, 'ojs.sh'), 'php', 'plugins/generic/ojsbrMcp/tools/dev/admin.php', *args], capture_output=True, text=True).stdout
+    out = subprocess.run([os.path.join(HERE, 'ojs.sh'), 'php', 'plugins/generic/lorenzoOjsMcp/tools/dev/admin.php', *args], capture_output=True, text=True).stdout
     return [l for l in out.splitlines() if l and 'Deprecated' not in l][-1]
 
 def credential(*args):

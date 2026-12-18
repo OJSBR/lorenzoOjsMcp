@@ -1,7 +1,7 @@
 <?php
 
 /**
- * @file plugins/generic/ojsbrMcp/classes/tools/IssueTools.php
+ * @file plugins/generic/lorenzoOjsMcp/classes/tools/IssueTools.php
  *
  * Copyright (c) 2026 OJSBR (https://ojsbr.com)
  * Distributed under the GNU GPL v3. For full terms see the file docs/COPYING.
@@ -12,13 +12,13 @@
  *  journal managers, as in the core's issue grid (IssueGridHandler).
  */
 
-namespace APP\plugins\generic\ojsbrMcp\classes\tools;
+namespace APP\plugins\generic\lorenzoOjsMcp\classes\tools;
 
 use APP\facades\Repo;
 use APP\issue\Issue;
-use APP\plugins\generic\ojsbrMcp\classes\mcp\ToolContext;
-use APP\plugins\generic\ojsbrMcp\classes\mcp\ToolDefinition;
-use APP\plugins\generic\ojsbrMcp\classes\mcp\ToolError;
+use APP\plugins\generic\lorenzoOjsMcp\classes\mcp\ToolContext;
+use APP\plugins\generic\lorenzoOjsMcp\classes\mcp\ToolDefinition;
+use APP\plugins\generic\lorenzoOjsMcp\classes\mcp\ToolError;
 use APP\submission\Submission;
 use PKP\core\Core;
 use PKP\observers\events\MetadataChanged;

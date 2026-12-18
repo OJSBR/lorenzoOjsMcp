@@ -1,5 +1,5 @@
 # Tests run only on pushes to the stable branches (the merge), never on pull requests or other
-# branches, so each change is tested once. To test a branch before merging: Actions → ojsbrMcp →
+# branches, so each change is tested once. To test a branch before merging: Actions → lorenzoOjsMcp →
 # Run workflow (or `gh workflow run stable-3_5_0.yml --ref <branch>`). Tags are not tested again
 # (they were tested on the merge). Documentation-only changes do not run the tests.
 on:
@@ -10,7 +10,7 @@ on:
       - '**.md'
       - 'docs/**'
   workflow_dispatch:
-name: ojsbrMcp
+name: lorenzoOjsMcp
 # A new push to the same branch cancels the run still going.
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
@@ -19,7 +19,7 @@ jobs:
   # pkp/pkp-github-actions clones the plugin anonymously: it only runs while the repository is public.
   # Two combinations instead of four: both PHP versions and both databases are still covered
   # (8.3 + MySQL, 8.2 + PostgreSQL), at half the runner time.
-  ojsbrMcp:
+  lorenzoOjsMcp:
     if: ${{ !github.event.repository.private }}
     runs-on: ubuntu-24.04
     timeout-minutes: 30
@@ -33,7 +33,7 @@ jobs:
           - application: ojs
             php-version: 8.2
             database: pgsql
-    name: ojsbrMcp (${{ matrix.application }}, ${{ matrix.php-version }}, ${{ matrix.database }})
+    name: lorenzoOjsMcp (${{ matrix.application }}, ${{ matrix.php-version }}, ${{ matrix.database }})
     steps:
       - uses: pkp/pkp-github-actions@v1
         with:

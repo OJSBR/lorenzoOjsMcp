@@ -1,7 +1,7 @@
 #!/bin/sh
 # Install the clean OJS of tools/dev/docker-compose.yml through the web installer.
 set -e
-C="docker compose -f $(dirname "$0")/docker-compose.yml -p ojsbrmcp"
+C="docker compose -f $(dirname "$0")/docker-compose.yml -p lorenzoojsmcp"
 PORT="${OJS_PORT:-8090}"
 until curl -s -o /dev/null "http://localhost:${PORT}/"; do sleep 2; done
 $C exec -T ojs sh -c "sed -i 's/^api_key_secret = .*/api_key_secret = \"devsecret\"/' config.inc.php; sed -i 's|^base_url = .*|base_url = \"http://localhost:${PORT}\"|' config.inc.php"

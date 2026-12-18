@@ -1,7 +1,7 @@
 <?php
 
 /**
- * @file plugins/generic/ojsbrMcp/classes/mcp/ToolError.php
+ * @file plugins/generic/lorenzoOjsMcp/classes/mcp/ToolError.php
  *
  * Copyright (c) 2026 OJSBR (https://ojsbr.com)
  * Distributed under the GNU GPL v3. For full terms see the file docs/COPYING.
@@ -13,9 +13,9 @@
  *  editorial content.
  */
 
-namespace APP\plugins\generic\ojsbrMcp\classes\mcp;
+namespace APP\plugins\generic\lorenzoOjsMcp\classes\mcp;
 
-use APP\plugins\generic\ojsbrMcp\classes\security\AuditLog;
+use APP\plugins\generic\lorenzoOjsMcp\classes\security\AuditLog;
 use RuntimeException;
 
 class ToolError extends RuntimeException

@@ -1,7 +1,7 @@
 <?php
 
 /**
- * @file plugins/generic/ojsbrMcp/classes/mcp/ToolContext.php
+ * @file plugins/generic/lorenzoOjsMcp/classes/mcp/ToolContext.php
  *
  * Copyright (c) 2026 OJSBR (https://ojsbr.com)
  * Distributed under the GNU GPL v3. For full terms see the file docs/COPYING.
@@ -17,11 +17,11 @@
  *  code that reads $request->getContext() works on the right journal).
  */
 
-namespace APP\plugins\generic\ojsbrMcp\classes\mcp;
+namespace APP\plugins\generic\lorenzoOjsMcp\classes\mcp;
 
 use APP\core\Application;
-use APP\plugins\generic\ojsbrMcp\classes\security\AgentSession;
-use APP\plugins\generic\ojsbrMcp\OjsbrMcpPlugin;
+use APP\plugins\generic\lorenzoOjsMcp\classes\security\AgentSession;
+use APP\plugins\generic\lorenzoOjsMcp\LorenzoOjsMcpPlugin;
 use APP\submission\Submission;
 use PKP\context\Context;
 use PKP\core\Registry;
@@ -43,7 +43,7 @@ class ToolContext
         public readonly AgentSession $session,
         public readonly ToolDefinition $tool,
         public readonly array $args,
-        public readonly OjsbrMcpPlugin $plugin,
+        public readonly LorenzoOjsMcpPlugin $plugin,
     ) {
     }
 

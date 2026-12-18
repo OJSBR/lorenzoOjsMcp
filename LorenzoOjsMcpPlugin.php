@@ -1,12 +1,12 @@
 <?php
 
 /**
- * @file plugins/generic/ojsbrMcp/OjsbrMcpPlugin.php
+ * @file plugins/generic/lorenzoOjsMcp/LorenzoOjsMcpPlugin.php
  *
  * Copyright (c) 2026 OJSBR (https://ojsbr.com)
  * Distributed under the GNU GPL v3. For full terms see the file docs/COPYING.
  *
- * @class OjsbrMcpPlugin
+ * @class LorenzoOjsMcpPlugin
  *
  * @brief A Model Context Protocol (MCP) server inside OJS, so that AI agents (Codex, Claude
  *  Code, Cursor, Gemini CLI...) can do an editor's work through tools, each agent with its own
@@ -15,16 +15,16 @@
  *
  *  - Endpoint: [index.php]/index/api/v1/mcp (every journal of the credential) or
  *    [index.php]/{journal}/api/v1/mcp (that journal), Streamable HTTP transport.
- *  - Management: Settings > MCP (agents), where managers create, view and revoke credentials and
+ *  - Management: Settings > Lorenzo OJS MCP, where managers create, view and revoke credentials and
  *    read the audit log of their journal.
  */
 
-namespace APP\plugins\generic\ojsbrMcp;
+namespace APP\plugins\generic\lorenzoOjsMcp;
 
 use APP\core\Application;
-use APP\plugins\generic\ojsbrMcp\classes\mcp\McpController;
-use APP\plugins\generic\ojsbrMcp\classes\migration\SchemaMigration;
-use APP\plugins\generic\ojsbrMcp\classes\pages\McpAccessHandler;
+use APP\plugins\generic\lorenzoOjsMcp\classes\mcp\McpController;
+use APP\plugins\generic\lorenzoOjsMcp\classes\migration\SchemaMigration;
+use APP\plugins\generic\lorenzoOjsMcp\classes\pages\McpAccessHandler;
 use APP\template\TemplateManager;
 use Illuminate\Support\Facades\DB;
 use PKP\core\APIRouter;
@@ -37,10 +37,13 @@ use PKP\plugins\GenericPlugin;
 use PKP\plugins\Hook;
 use PKP\security\Role;
 
-class OjsbrMcpPlugin extends GenericPlugin
+class LorenzoOjsMcpPlugin extends GenericPlugin
 {
     /** The management page. */
-    public const PAGE = 'ojsbrMcp';
+    public const PAGE = 'lorenzoOjsMcp';
+
+    /** The management page under the plugin's former name (ojsbrMcp): redirected to PAGE. */
+    public const LEGACY_PAGE = 'ojsbrMcp';
 
     /** Defaults of the site-wide settings. */
     public const DEFAULT_RATE_LIMIT = 120;
@@ -75,12 +78,12 @@ class OjsbrMcpPlugin extends GenericPlugin
 
     public function getDisplayName(): string
     {
-        return __('plugins.generic.ojsbrMcp.displayName');
+        return __('plugins.generic.lorenzoOjsMcp.displayName');
     }
 
     public function getDescription(): string
     {
-        return __('plugins.generic.ojsbrMcp.description');
+        return __('plugins.generic.lorenzoOjsMcp.description');
     }
 
     public function getInstallMigration(): SchemaMigration
@@ -103,7 +106,7 @@ class OjsbrMcpPlugin extends GenericPlugin
             try {
                 (new SchemaMigration())->up();
             } catch (\Throwable $e) {
-                error_log('ojsbrMcp: could not create the tables of the plugin: ' . $e->getMessage());
+                error_log('lorenzoOjsMcp: could not create the tables of the plugin: ' . $e->getMessage());
             }
         }
         $this->syncSiteEnabled();
@@ -201,7 +204,11 @@ class OjsbrMcpPlugin extends GenericPlugin
      */
     public function callbackLoadHandler($hookName, $args): bool
     {
-        if ($args[0] !== self::PAGE || !Application::get()->getRequest()->getContext() || !SchemaMigration::installed()) {
+        $request = Application::get()->getRequest();
+        if ($args[0] === self::LEGACY_PAGE && $request->getContext()) {
+            $request->redirectUrl($this->getPageUrl($request, $args[1] ?: null, $request->getQueryArray()));
+        }
+        if ($args[0] !== self::PAGE || !$request->getContext() || !SchemaMigration::installed()) {
             return Hook::CONTINUE;
         }
         $handler = &$args[3];
@@ -224,7 +231,7 @@ class OjsbrMcpPlugin extends GenericPlugin
             return Hook::CONTINUE;
         }
         $item = [
-            'name' => __('plugins.generic.ojsbrMcp.menu'),
+            'name' => __('plugins.generic.lorenzoOjsMcp.menu'),
             'url' => $this->getPageUrl($request),
             'isCurrent' => $request->getRequestedPage() === self::PAGE,
         ];
@@ -250,9 +257,9 @@ class OjsbrMcpPlugin extends GenericPlugin
             return $actions;
         }
         array_unshift($actions, new LinkAction(
-            'ojsbrMcpManage',
+            'lorenzoOjsMcpManage',
             new RedirectAction($this->getPageUrl($request)),
-            __('plugins.generic.ojsbrMcp.manage')
+            __('plugins.generic.lorenzoOjsMcp.manage')
         ));
         return $actions;
     }
@@ -265,5 +272,5 @@ class OjsbrMcpPlugin extends GenericPlugin
 }
 
 if (!PKP_STRICT_MODE) {
-    class_alias('\APP\plugins\generic\ojsbrMcp\OjsbrMcpPlugin', '\OjsbrMcpPlugin');
+    class_alias('\APP\plugins\generic\lorenzoOjsMcp\LorenzoOjsMcpPlugin', '\LorenzoOjsMcpPlugin');
 }

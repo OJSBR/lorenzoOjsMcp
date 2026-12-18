@@ -1,7 +1,7 @@
 <?php
 
 /**
- * @file plugins/generic/ojsbrMcp/classes/tools/bridges/DocumentedSettings.php
+ * @file plugins/generic/lorenzoOjsMcp/classes/tools/bridges/DocumentedSettings.php
  *
  * Copyright (c) 2026 OJSBR (https://ojsbr.com)
  * Distributed under the GNU GPL v3. For full terms see the file docs/COPYING.
@@ -13,7 +13,7 @@
  *  the plugin has not stored yet. Secrets are never listed here.
  */
 
-namespace APP\plugins\generic\ojsbrMcp\classes\tools\bridges;
+namespace APP\plugins\generic\lorenzoOjsMcp\classes\tools\bridges;
 
 class DocumentedSettings
 {
