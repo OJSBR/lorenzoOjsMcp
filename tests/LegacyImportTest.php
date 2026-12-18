@@ -10,7 +10,9 @@
  *
  * @brief Upgrading from the plugin's former name (ojsbrMcp): its tables, with their rows, and its
  *  settings pass to Lorenzo OJS MCP, and the old plugin is turned off. Needs the plugin's tables
- *  (tests/ci/setup.php install); leaves the database as it found it.
+ *  (tests/ci/setup.php install) and a journal; leaves the database as it found it. plugin_settings
+ *  has a foreign key to the journals, so the settings written here belong to a real journal, under
+ *  names no code reads.
  */
 
 namespace APP\plugins\generic\lorenzoOjsMcp\tests;
@@ -24,8 +26,14 @@ use PKP\tests\PKPTestCase;
 #[CoversClass(SchemaMigration::class)]
 class LegacyImportTest extends PKPTestCase
 {
-    /** A context id no journal has, so the settings written here touch nothing real. */
-    protected const CONTEXT_ID = 987654;
+    /** Setting names only this test writes. */
+    protected const COPIED = 'legacyImportTestCopied';
+    protected const KEPT = 'legacyImportTestKept';
+
+    protected int $contextId;
+
+    /** The legacy "enabled" flag of the journal before the test (null: none). */
+    protected ?string $legacyEnabled;
 
     protected function setUp(): void
     {
@@ -33,19 +41,33 @@ class LegacyImportTest extends PKPTestCase
         if (!SchemaMigration::installed()) {
             $this->markTestSkipped('The tables of the plugin are not installed.');
         }
+        $contextId = DB::table('journals')->min('journal_id');
+        if ($contextId === null) {
+            $this->markTestSkipped('No journal.');
+        }
+        $this->contextId = (int) $contextId;
+        $this->legacyEnabled = $this->legacy()->where('setting_name', 'enabled')->value('setting_value');
     }
 
     protected function tearDown(): void
     {
-        foreach (SchemaMigration::LEGACY_TABLES as $table => $legacy) {
-            if (Schema::hasTable($legacy) && !Schema::hasTable($table)) {
-                Schema::rename($legacy, $table);
+        if (isset($this->contextId)) {
+            foreach (SchemaMigration::LEGACY_TABLES as $table => $legacy) {
+                if (Schema::hasTable($legacy) && !Schema::hasTable($table)) {
+                    Schema::rename($legacy, $table);
+                }
+            }
+            DB::table('plugin_settings')
+                ->whereIn('plugin_name', [SchemaMigration::PLUGIN_NAME, SchemaMigration::LEGACY_PLUGIN_NAME])
+                ->where('context_id', $this->contextId)
+                ->whereIn('setting_name', [self::COPIED, self::KEPT])
+                ->delete();
+            if ($this->legacyEnabled === null) {
+                $this->legacy()->where('setting_name', 'enabled')->delete();
+            } else {
+                $this->legacy()->where('setting_name', 'enabled')->update(['setting_value' => $this->legacyEnabled]);
             }
         }
-        DB::table('plugin_settings')
-            ->whereIn('plugin_name', [SchemaMigration::PLUGIN_NAME, SchemaMigration::LEGACY_PLUGIN_NAME])
-            ->where('context_id', self::CONTEXT_ID)
-            ->delete();
         parent::tearDown();
     }
 
@@ -58,23 +80,12 @@ class LegacyImportTest extends PKPTestCase
         foreach (SchemaMigration::LEGACY_TABLES as $table => $legacy) {
             Schema::rename($table, $legacy);
         }
-        foreach (['enabled' => ['1', 'bool'], 'allowEditors' => ['1', 'bool'], 'rateLimit' => ['30', 'int']] as $name => [$value, $type]) {
-            DB::table('plugin_settings')->insert([
-                'plugin_name' => SchemaMigration::LEGACY_PLUGIN_NAME,
-                'context_id' => self::CONTEXT_ID,
-                'setting_name' => $name,
-                'setting_value' => $value,
-                'setting_type' => $type,
-            ]);
+        $this->legacy()->where('setting_name', 'enabled')->delete();
+        foreach (['enabled' => '1', self::COPIED => 'from ojsbrMcp', self::KEPT => 'from ojsbrMcp'] as $name => $value) {
+            $this->insertSetting(SchemaMigration::LEGACY_PLUGIN_NAME, $name, $value);
         }
         // A setting already saved under the new name wins.
-        DB::table('plugin_settings')->insert([
-            'plugin_name' => SchemaMigration::PLUGIN_NAME,
-            'context_id' => self::CONTEXT_ID,
-            'setting_name' => 'rateLimit',
-            'setting_value' => '60',
-            'setting_type' => 'int',
-        ]);
+        $this->insertSetting(SchemaMigration::PLUGIN_NAME, self::KEPT, 'already new');
         $this->assertFalse(SchemaMigration::installed());
 
         (new SchemaMigration())->up();
@@ -88,24 +99,37 @@ class LegacyImportTest extends PKPTestCase
 
         $settings = DB::table('plugin_settings')
             ->where('plugin_name', SchemaMigration::PLUGIN_NAME)
-            ->where('context_id', self::CONTEXT_ID)
+            ->where('context_id', $this->contextId)
             ->pluck('setting_value', 'setting_name')
             ->all();
-        $this->assertSame('1', $settings['enabled']);
-        $this->assertSame('1', $settings['allowEditors']);
-        $this->assertSame('60', $settings['rateLimit']);
-
-        $this->assertSame('0', DB::table('plugin_settings')
-            ->where('plugin_name', SchemaMigration::LEGACY_PLUGIN_NAME)
-            ->where('context_id', self::CONTEXT_ID)
-            ->where('setting_name', 'enabled')
-            ->value('setting_value'));
+        $this->assertSame('from ojsbrMcp', $settings[self::COPIED] ?? null);
+        $this->assertSame('already new', $settings[self::KEPT] ?? null);
+        $this->assertSame('0', $this->legacy()->where('setting_name', 'enabled')->value('setting_value'));
     }
 
     public function testNothingHappensWithoutOjsbrMcp(): void
     {
+        $before = DB::table('plugin_settings')->where('plugin_name', SchemaMigration::PLUGIN_NAME)->count();
         (new SchemaMigration())->importLegacy();
         $this->assertTrue(SchemaMigration::installed());
-        $this->assertFalse(DB::table('plugin_settings')->where('context_id', self::CONTEXT_ID)->exists());
+        $this->assertSame($before, DB::table('plugin_settings')->where('plugin_name', SchemaMigration::PLUGIN_NAME)->count());
+    }
+
+    protected function legacy(): \Illuminate\Database\Query\Builder
+    {
+        return DB::table('plugin_settings')
+            ->where('plugin_name', SchemaMigration::LEGACY_PLUGIN_NAME)
+            ->where('context_id', $this->contextId);
+    }
+
+    protected function insertSetting(string $plugin, string $name, string $value): void
+    {
+        DB::table('plugin_settings')->insert([
+            'plugin_name' => $plugin,
+            'context_id' => $this->contextId,
+            'setting_name' => $name,
+            'setting_value' => $value,
+            'setting_type' => 'string',
+        ]);
     }
 }
